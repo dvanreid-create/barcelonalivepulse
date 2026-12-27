@@ -1,0 +1,883 @@
+{
+ "venues": {
+  "marenostrum": {
+   "source": "https://marenostrumfuengirola.com/",
+   "note": "The homepage lists the whole season with per-event deep links and dates.",
+   "acts": {
+    "fulanita fest 27": {
+     "url": "https://marenostrumfuengirola.com/eventos/fulanita-fest-27/",
+     "date": "27-28-29-30/05/2027",
+     "venue_name": "FULANITA FEST 27"
+    },
+    "festival de rock marenostrum fuengirola": {
+     "url": "https://marenostrumfuengirola.com/eventos/festival-de-rock-marenostrum-fuengirola/",
+     "date": "05/06/2027",
+     "venue_name": "FESTIVAL DE ROCK MARENOSTRUM FUENGIROLA"
+    },
+    "la cochera comedy sohail grison no es facil ser grison": {
+     "url": "https://marenostrumfuengirola.com/eventos/la-cochera-comedy-sohail-grison-no-es-facil-ser-grison/",
+     "date": "06/06/2027",
+     "venue_name": "LA COCHERA COMEDY SOHAIL – GRISON «NO ES FÁCIL SER GRISON»"
+    },
+    "siloe": {
+     "url": "https://marenostrumfuengirola.com/eventos/siloe/",
+     "date": "11/06/2027",
+     "venue_name": "SILOE"
+    },
+    "los estanques y el canijo de jerez": {
+     "url": "https://marenostrumfuengirola.com/eventos/los-estanques-y-el-canijo-de-jerez/",
+     "date": "12/06/2027",
+     "venue_name": "LOS ESTANQUES Y EL CANIJO DE JEREZ"
+    },
+    "la cochera comedy sohail petite lorena": {
+     "url": "https://marenostrumfuengirola.com/eventos/la-cochera-comedy-sohail-petite-lorena/",
+     "date": "13/06/2027",
+     "venue_name": "LA COCHERA COMEDY SOHAIL – PETITE LORENA"
+    },
+    "la cochera comedy sohail el brujo comico": {
+     "url": "https://marenostrumfuengirola.com/eventos/la-cochera-comedy-sohail-el-brujo-comico/",
+     "date": "27/06/2027",
+     "venue_name": "LA COCHERA COMEDY SOHAIL – EL BRUJO «CÓMICO»"
+    },
+    "rick astley": {
+     "url": "https://marenostrumfuengirola.com/eventos/rick-astley/",
+     "date": "09/07/2027",
+     "venue_name": "RICK ASTLEY"
+    },
+    "alejandro sanz": {
+     "url": "https://marenostrumfuengirola.com/eventos/alejandro-sanz-2/",
+     "date": "10/07/2027",
+     "venue_name": "ALEJANDRO SANZ"
+    },
+    "take that": {
+     "url": "https://marenostrumfuengirola.com/eventos/take-that/",
+     "date": "11/07/2027",
+     "venue_name": "TAKE THAT"
+    },
+    "don omar": {
+     "url": "https://marenostrumfuengirola.com/eventos/don-omar/",
+     "date": "16/07/2027",
+     "venue_name": "DON OMAR"
+    },
+    "marc anthony": {
+     "url": "https://marenostrumfuengirola.com/eventos/marc-anthony/",
+     "date": "18/07/2027",
+     "venue_name": "MARC ANTHONY"
+    },
+    "david bisbal": {
+     "url": "https://marenostrumfuengirola.com/eventos/david-bisbal/",
+     "date": "22/07/2027",
+     "venue_name": "DAVID BISBAL"
+    },
+    "tony hadley": {
+     "url": "https://marenostrumfuengirola.com/eventos/tony-hadley/",
+     "date": "25/07/2027",
+     "venue_name": "TONY HADLEY"
+    },
+    "god save the queen": {
+     "url": "https://marenostrumfuengirola.com/eventos/god-the-save-queen/",
+     "date": "29/07/2027",
+     "venue_name": "GOD SAVE THE QUEEN"
+    },
+    "gipsy kings by andre reyes": {
+     "url": "https://marenostrumfuengirola.com/eventos/gipsy-kings-by-andre-reyes/",
+     "date": "05/08/2027",
+     "venue_name": "GIPSY KINGS by André Reyes"
+    },
+    "pecos": {
+     "url": "https://marenostrumfuengirola.com/eventos/pecos/",
+     "date": "07/08/2027",
+     "venue_name": "PECOS"
+    },
+    "the beatles": {
+     "url": "https://marenostrumfuengirola.com/eventos/the-beatles/",
+     "date": "12/08/2027",
+     "venue_name": "THE BEATLES"
+    },
+    "luna sur": {
+     "url": "https://marenostrumfuengirola.com/eventos/luna-sur-2027/",
+     "date": "14/08/2027",
+     "venue_name": "LUNA SUR"
+    },
+    "cantajuego coco y pepe": {
+     "url": "https://marenostrumfuengirola.com/eventos/cantajuego-coco-y-pepe/",
+     "date": "18/08/2027",
+     "venue_name": "CANTAJUEGO – COCO Y PEPE"
+    },
+    "impulse tributo a pink floyd": {
+     "url": "https://marenostrumfuengirola.com/eventos/impulse-tributo-a-pink-floyd/",
+     "date": "19/08/2027",
+     "venue_name": "IMPULSE – TRIBUTO A PINK FLOYD"
+    },
+    "melendi": {
+     "url": "https://marenostrumfuengirola.com/eventos/melendi/",
+     "date": "21/08/2027",
+     "venue_name": "MELENDI"
+    },
+    "bryan adams": {
+     "url": "https://marenostrumfuengirola.com/eventos/bryan-adams/",
+     "date": "22/08/2027",
+     "venue_name": "BRYAN ADAMS"
+    }
+   }
+  },
+  "trinchera": {
+   "source": "https://mutick.com/l/malaga",
+   "acts": {
+    "tierra santa": {
+     "url": "https://mutick.com/e/entradas-tierra-santa-malaga-2027",
+     "date": "29/10/2027",
+     "venue_name": "TIERRA SANTA"
+    }
+   }
+  },
+  "paris15": {
+   "source": "https://paris15.es/eventos/",
+   "note": "Sala París 15 — the venue's own /eventos/ listing, read deterministically so its bill no longer depends on the weekly LLM sweep finding it. Ticket URL is the seller's when that seller pays us (entradas.com / El Corte Inglés / Fever / Ticketmaster), otherwise the venue's own event page, which always exists and carries the Comprar button, the doors/start times and the price. Shows the venue titles '(CANCELADO)' are skipped at parse time.",
+   "acts": {
+    "rufus t firefly": {
+     "url": "https://paris15.es/event/rufus-t-firefly/",
+     "date": "08/01/2026",
+     "venue_name": "RUFUS T. FIREFLY",
+     "time": "21:00"
+    },
+    "funzo": {
+     "url": "https://feverup.com/m/632234",
+     "date": "09/01/2026",
+     "venue_name": "FUNZO",
+     "time": "21:30"
+    },
+    "kabrones": {
+     "url": "https://paris15.es/event/kabrones/",
+     "date": "15/01/2026",
+     "venue_name": "KABRÖNES",
+     "time": "21:00"
+    },
+    "estados de animo": {
+     "url": "https://paris15.es/event/estados-de-animos/",
+     "date": "16/01/2026",
+     "venue_name": "ESTADOS DE ÁNIMO",
+     "time": "21:00"
+    },
+    "assault": {
+     "url": "https://paris15.es/event/assault/",
+     "date": "16/01/2026",
+     "venue_name": "ASSAULT",
+     "time": "23:59"
+    },
+    "los zigarros": {
+     "url": "https://paris15.es/event/los-zigarros/",
+     "date": "22/01/2026",
+     "venue_name": "LOS ZIGARROS",
+     "time": "21:30"
+    },
+    "ele a el dominio": {
+     "url": "https://paris15.es/event/ele-a-el-dominio/",
+     "date": "23/01/2026",
+     "venue_name": "ELE A EL DOMINIO",
+     "time": "20:30"
+    },
+    "retroessence": {
+     "url": "https://paris15.es/event/retroessence/",
+     "date": "23/01/2026",
+     "venue_name": "RETROESSENCE",
+     "time": "23:59"
+    },
+    "miguel zaguan": {
+     "url": "https://paris15.es/event/manuel-zagan/",
+     "date": "29/01/2026",
+     "venue_name": "MIGUEL ZAGUÁN",
+     "time": "21:00"
+    },
+    "javi medina": {
+     "url": "https://paris15.es/event/javi-medina/",
+     "date": "30/01/2026",
+     "venue_name": "JAVI MEDINA",
+     "time": "21:30"
+    },
+    "funambulista": {
+     "url": "https://www.entradas.com/event/funambulista-sala-paris-15-21877780/",
+     "date": "05/02/2026",
+     "venue_name": "FUNAMBULISTA",
+     "time": "21:30"
+    },
+    "rodrigo cuevas": {
+     "url": "https://paris15.es/event/rodrigo-cuevas-2/",
+     "date": "06/02/2026",
+     "venue_name": "RODRIGO CUEVAS",
+     "time": "21:00"
+    },
+    "dmana": {
+     "url": "https://paris15.es/event/dmana/",
+     "date": "12/02/2026",
+     "venue_name": "+dMANÁ",
+     "time": "21:30"
+    },
+    "nina polaca": {
+     "url": "https://paris15.es/event/nina-polaca/",
+     "date": "13/02/2026",
+     "venue_name": "NIÑA POLACA",
+     "time": "21:00"
+    },
+    "dread mar i": {
+     "url": "https://paris15.es/event/dread-mar-i/",
+     "date": "14/02/2026",
+     "venue_name": "DREAD MAR I",
+     "time": "21:00"
+    },
+    "the nu metal resurrection": {
+     "url": "https://paris15.es/event/the-nu-metal-resurrection/",
+     "date": "19/02/2026",
+     "venue_name": "THE NU-METAL RESURRECTION",
+     "time": "21:30"
+    },
+    "c mari": {
+     "url": "https://www.ticketmaster.es/event/1987627211?brand=base_mb_es",
+     "date": "21/02/2026",
+     "venue_name": "C. MARI",
+     "time": "21:00"
+    },
+    "la la love you": {
+     "url": "https://feverup.com/m/653967",
+     "date": "26/02/2026",
+     "venue_name": "LA LA LOVE YOU",
+     "time": "21:30"
+    },
+    "neon collective brit festival": {
+     "url": "https://paris15.es/event/neon-collective-a-brit-show/",
+     "date": "27/02/2026",
+     "venue_name": "NEON COLLECTIVE: BRIT FESTIVAL",
+     "time": "21:00"
+    },
+    "siempre heroes": {
+     "url": "https://www.ticketmaster.es/event/siempre-heroes-entradas/1517415792",
+     "date": "28/02/2026",
+     "venue_name": "SIEMPRE HÉROES",
+     "time": "21:00"
+    },
+    "pignoise": {
+     "url": "https://paris15.es/event/pignoise-2/",
+     "date": "05/03/2026",
+     "venue_name": "PIGNOISE",
+     "time": "21:00"
+    },
+    "j abdiel": {
+     "url": "https://paris15.es/event/j-abdiel/",
+     "date": "11/03/2026",
+     "venue_name": "J ABDIEL",
+     "time": "21:30"
+    },
+    "carmen aviles": {
+     "url": "https://paris15.es/event/carmen-aviles/",
+     "date": "13/03/2026",
+     "venue_name": "CARMEN AVILÉS",
+     "time": "21:00"
+    },
+    "space hammu": {
+     "url": "https://paris15.es/event/space-hammu/",
+     "date": "19/03/2026",
+     "venue_name": "SPACE HAMMU",
+     "time": "21:00"
+    },
+    "alvaro de luna": {
+     "url": "https://paris15.es/event/alvaro-de-luna/",
+     "date": "20/03/2026",
+     "venue_name": "ÁLVARO DE LUNA",
+     "time": "21:30"
+    },
+    "holi not holi": {
+     "url": "https://paris15.es/event/holi-not-holi/",
+     "date": "02/04/2026",
+     "venue_name": "HOLI NOT HOLI",
+     "time": "20:00"
+    },
+    "sidecars": {
+     "url": "https://paris15.es/event/sidecars-2/",
+     "date": "03/04/2026",
+     "venue_name": "SIDECARS",
+     "time": "21:00"
+    },
+    "marwan": {
+     "url": "https://paris15.es/event/marwan/",
+     "date": "09/04/2026",
+     "venue_name": "MARWÁN",
+     "time": "21:00"
+    },
+    "conchita": {
+     "url": "https://paris15.es/event/conchita/",
+     "date": "16/04/2026",
+     "venue_name": "CONCHITA",
+     "time": "21:00"
+    },
+    "lucho rk": {
+     "url": "https://paris15.es/event/lucho-rk/",
+     "date": "17/04/2026",
+     "venue_name": "LUCHO RK (AGOTADO)",
+     "time": "21:00"
+    },
+    "alchemy project": {
+     "url": "https://paris15.es/event/alchemy-project/",
+     "date": "23/04/2026",
+     "venue_name": "ALCHEMY PROJECT",
+     "time": "21:00"
+    },
+    "linkoln park": {
+     "url": "https://paris15.es/event/linkoln-park/",
+     "date": "24/04/2026",
+     "venue_name": "LINKOLN PARK",
+     "time": "21:30"
+    },
+    "ana carla maza": {
+     "url": "https://paris15.es/event/ana-carla-maza/",
+     "date": "02/05/2026",
+     "venue_name": "ANA CARLA MAZA",
+     "time": "21:00"
+    },
+    "mescalina": {
+     "url": "https://www.entradas.com/event/mescalina-80senespanol-sala-paris-15-21952075/",
+     "date": "07/05/2026",
+     "venue_name": "MESCALINA",
+     "time": "21:30"
+    },
+    "pibes chorros": {
+     "url": "https://paris15.es/event/pibes-chorros/",
+     "date": "13/05/2026",
+     "venue_name": "PIBES CHORROS",
+     "time": "21:00"
+    },
+    "raule": {
+     "url": "https://paris15.es/event/raule-2/",
+     "date": "14/05/2026",
+     "venue_name": "RAULE",
+     "time": "21:00"
+    },
+    "cris lora": {
+     "url": "https://paris15.es/event/cris-lora/",
+     "date": "21/05/2026",
+     "venue_name": "CRIS LORA",
+     "time": "21:00"
+    },
+    "nil moliner": {
+     "url": "https://paris15.es/event/nil-moliner/",
+     "date": "22/05/2026",
+     "venue_name": "NIL MOLINER",
+     "time": "21:00"
+    },
+    "foyone": {
+     "url": "https://www.entradas.com/event/foyone-en-la-casa-sala-paris-15-22293834/?affiliate=TTZ",
+     "date": "28/05/2026",
+     "venue_name": "FOYONE",
+     "time": "21:00"
+    },
+    "la fuga": {
+     "url": "https://paris15.es/event/la-fuga/",
+     "date": "22/10/2026",
+     "venue_name": "LA FUGA",
+     "time": "21:00"
+    }
+   }
+  },
+  "unientradas_cervantes": {
+   "source": "https://apiw5.janto.es/v5/events/01?combinedsalesentities=91,110",
+   "note": "Teatro Cervantes / Teatro Echegaray / Sohrlin Andalucia / Coral Promusica at Sala Fundacion Unicaja - read directly from unientradas.es's own JSON API (apiw5.janto.es), deterministically, so these venues' bills no longer depend on the weekly LLM sweep finding them (see CONTEXT.md 2026-10-01). Music-genre-filtered inside scrape_janto(); Cine Albeniz and Danza Malaga rows from the same feed are deliberately excluded.",
+   "acts": {
+    "galacho de malaga": {
+     "url": "https://www.unientradas.es/es/espectaculo/galacho-de-malaga/26-27GalachoMala",
+     "date": "10/04/2027",
+     "venue_name": "Galacho de Málaga",
+     "venue": "MiMMA",
+     "time": "13:00",
+     "price": "25,00 EUR",
+     "genre": "Flamenco"
+    },
+    "jose fermin fernandez": {
+     "url": "https://www.unientradas.es/es/espectaculo/jose-fermin-fernandez/26-27FerminFerna",
+     "date": "04/04/2027",
+     "venue_name": "José Fermín Fernández",
+     "venue": "MiMMA",
+     "time": "13:00",
+     "price": "25,00 EUR",
+     "genre": "Flamenco"
+    },
+    "manuel de la nina": {
+     "url": "https://www.unientradas.es/es/espectaculo/manuel-de-la-nina/26-27NinaManuel",
+     "date": "03/04/2027",
+     "venue_name": "Manuel de la Nina",
+     "venue": "MiMMA",
+     "time": "13:00",
+     "price": "25,00 EUR",
+     "genre": "Flamenco"
+    },
+    "teresa hernandez": {
+     "url": "https://www.unientradas.es/es/espectaculo/teresa-hernandez/26-27TeresaHerna",
+     "date": "11/04/2027",
+     "venue_name": "Teresa Hernández",
+     "venue": "MiMMA",
+     "time": "13:00",
+     "price": "25,00 EUR",
+     "genre": "Flamenco"
+    },
+    "andres barrios": {
+     "url": "https://www.unientradas.es/es/espectaculo/andres-barrios/26-27BarriosAndr",
+     "date": "11/04/2027",
+     "venue_name": "Andrés Barrios",
+     "venue": "Teatro Cervantes",
+     "time": "19:00",
+     "price": "24,00 EUR",
+     "genre": "Flamenco"
+    },
+    "antonio rey": {
+     "url": "https://www.unientradas.es/es/espectaculo/antonio-rey/26-27ReyAntonio",
+     "date": "06/04/2027",
+     "venue_name": "Antonio Rey",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "30,00 EUR",
+     "genre": "Flamenco"
+    },
+    "arcangel y sergio de lope": {
+     "url": "https://www.unientradas.es/es/espectaculo/arcangel-y-sergio-de-lope/26-27LopeArcange",
+     "date": "03/04/2027",
+     "venue_name": "Arcángel y Sergio de Lope",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "30,00 EUR",
+     "genre": "Flamenco"
+    },
+    "flamenco lo seras tu 2027": {
+     "url": "https://www.unientradas.es/es/espectaculo/flamenco-lo-seras-tu-2027/FLAMENCO27",
+     "date": "11/04/2027",
+     "venue_name": "Flamenco Lo Seras Tu 2027",
+     "venue": "Teatro Cervantes",
+     "time": "23:59",
+     "price": "16,00 EUR",
+     "genre": "Flamenco"
+    },
+    "jesus mendez": {
+     "url": "https://www.unientradas.es/es/espectaculo/jesus-mendez/26-27MendezJesus",
+     "date": "05/04/2027",
+     "venue_name": "Jesús Méndez",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "30,00 EUR",
+     "genre": "Flamenco"
+    },
+    "rafael ramirez": {
+     "url": "https://www.unientradas.es/es/espectaculo/rafael-ramirez/26-27RamirezRafa",
+     "date": "07/04/2027",
+     "venue_name": "Rafael Ramírez",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "30,00 EUR",
+     "genre": "Flamenco"
+    },
+    "sandra carrasco con david de arahal": {
+     "url": "https://www.unientradas.es/es/espectaculo/sandra-carrasco-con-david-de-arahal/26-27ArahalCarra",
+     "date": "04/04/2027",
+     "venue_name": "Sandra Carrasco con David de Arahal",
+     "venue": "Teatro Cervantes",
+     "time": "19:00",
+     "price": "30,00 EUR",
+     "genre": "Flamenco"
+    },
+    "tino di geraldo": {
+     "url": "https://www.unientradas.es/es/espectaculo/tino-di-geraldo/26-27GeraldoTino",
+     "date": "10/04/2027",
+     "venue_name": "Tino Di Geraldo",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "27,00 EUR",
+     "genre": "Flamenco"
+    },
+    "albert vila quartet": {
+     "url": "https://www.unientradas.es/es/espectaculo/albert-vila-quartet/albertvila",
+     "date": "06/02/2027",
+     "venue_name": "Albert Vila Quartet",
+     "venue": "Sala Fundación Unicaja Mª Cristina",
+     "time": "20:00",
+     "price": "18,00 EUR",
+     "genre": "Jazz & Soul"
+    },
+    "andrea motis ft jurandir da silva": {
+     "url": "https://www.unientradas.es/es/espectaculo/andrea-motis-ft-jurandir-da-silva/motisdasilva",
+     "date": "17/04/2027",
+     "venue_name": "Andrea Motis Ft Jurandir Da Silva",
+     "venue": "Sala Fundación Unicaja Mª Cristina",
+     "time": "20:00",
+     "price": "18,00 EUR",
+     "genre": "Jazz & Soul"
+    },
+    "jorge pardo trio": {
+     "url": "https://www.unientradas.es/es/espectaculo/jorge-pardo-trio/pardo",
+     "date": "08/05/2027",
+     "venue_name": "Jorge Pardo Trío",
+     "venue": "Sala Fundación Unicaja Mª Cristina",
+     "time": "20:00",
+     "price": "18,00 EUR",
+     "genre": "Jazz & Soul"
+    },
+    "nacho loring noneto": {
+     "url": "https://www.unientradas.es/es/espectaculo/nacho-loring-noneto/loring",
+     "date": "30/01/2027",
+     "venue_name": "Nacho Loring Noneto",
+     "venue": "Sala Fundación Unicaja Mª Cristina",
+     "time": "20:00",
+     "price": "18,00 EUR",
+     "genre": "Jazz & Soul"
+    },
+    "la traviata": {
+     "url": "https://www.unientradas.es/es/espectaculo/la-traviata/26-27TraviataLa",
+     "date": "19-21/02/2027",
+     "venue_name": "La Traviata",
+     "venue": "Teatro Cervantes",
+     "time": "19:30",
+     "price": "28,00 EUR",
+     "genre": "Classical"
+    },
+    "norma": {
+     "url": "https://www.unientradas.es/es/espectaculo/norma/26-27NormaBellin",
+     "date": "28-30/05/2027",
+     "venue_name": "Norma",
+     "venue": "Teatro Cervantes",
+     "time": "19:30",
+     "price": "28,00 EUR",
+     "genre": "Classical"
+    },
+    "mosma26 27": {
+     "url": "https://www.unientradas.es/es/espectaculo/mosma26-27/26MOSMA",
+     "date": "13/06/2027",
+     "venue_name": "Mosma26-27",
+     "venue": "Teatro Cervantes",
+     "time": "00:00",
+     "price": "12,00 EUR",
+     "genre": "Classical"
+    },
+    "arco gira 10 motivos para seguir cantando": {
+     "url": "https://www.unientradas.es/es/espectaculo/arco-gira-10-motivos-para-seguir-cantando/27-28ArcoGira10",
+     "date": "10/09/2027",
+     "venue_name": "Arco. Gira 10 Motivos Para Seguir Cantando",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "10,00 EUR",
+     "genre": "Classical"
+    },
+    "argentina": {
+     "url": "https://www.unientradas.es/es/espectaculo/argentina/26-27ArgentinaTe",
+     "date": "31/01/2027",
+     "venue_name": "Argentina",
+     "venue": "Teatro Cervantes",
+     "time": "19:00",
+     "price": "15,00 EUR",
+     "genre": "Classical"
+    },
+    "belen aguilera": {
+     "url": "https://www.unientradas.es/es/espectaculo/belen-aguilera/26-27AguileraB",
+     "date": "02/02/2027",
+     "venue_name": "Belén Aguilera",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "16,00 EUR",
+     "genre": "Classical"
+    },
+    "benjamin clementine": {
+     "url": "https://www.unientradas.es/es/espectaculo/benjamin-clementine/26-27ClementineB",
+     "date": "09/05/2027",
+     "venue_name": "Benjamin Clementine",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "16,00 EUR",
+     "genre": "Classical"
+    },
+    "cantores de hispalis": {
+     "url": "https://www.unientradas.es/es/espectaculo/cantores-de-hispalis/26-27HispalisCre",
+     "date": "20/03/2027",
+     "venue_name": "Cantores de Híspalis",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "14,00 EUR",
+     "genre": "Classical"
+    },
+    "chucho valdes royal quartet cuba and beyond": {
+     "url": "https://www.unientradas.es/es/espectaculo/chucho-valdes-royal-quartet-cuba-and-beyond/26-27ValdesQuart",
+     "date": "23/06/2027",
+     "venue_name": "Chucho Valdés Royal Quartet. Cuba & Beyond",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "20,00 EUR",
+     "genre": "Classical"
+    },
+    "cine philharmonic orchestra": {
+     "url": "https://www.unientradas.es/es/espectaculo/cine-philharmonic-orchestra/26-27CinePhiOrch",
+     "date": "07/01/2027",
+     "venue_name": "Cine Philharmonic Orchestra",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "22,00 EUR",
+     "genre": "Classical"
+    },
+    "concierto extraordinario de ano nuevo": {
+     "url": "https://www.unientradas.es/es/espectaculo/concierto-extraordinario-de-ano-nuevo/26-27NuevoConcie",
+     "date": "03/01/2027",
+     "venue_name": "Concierto Extraordinario de Año Nuevo",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "12,00 EUR",
+     "genre": "Classical"
+    },
+    "depedro furia y calma": {
+     "url": "https://www.unientradas.es/es/espectaculo/depedro-furia-y-calma/26-27PedrodeFuri",
+     "date": "25/06/2027",
+     "venue_name": "Depedro. Furia y Calma",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "14,00 EUR",
+     "genre": "Classical"
+    },
+    "eliades ochoa como nunca world tour": {
+     "url": "https://www.unientradas.es/es/espectaculo/eliades-ochoa-como-nunca-world-tour/26-27OchoaNunca",
+     "date": "27/06/2027",
+     "venue_name": "Eliades Ochoa · ¡como Nunca! World Tour",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "16,00 EUR",
+     "genre": "Classical"
+    },
+    "izaro arkitektura": {
+     "url": "https://www.unientradas.es/es/espectaculo/izaro-arkitektura/26-27IzaroArk",
+     "date": "16/06/2027",
+     "venue_name": "Izaro. Arkitektura",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "27,00 EUR",
+     "genre": "Classical"
+    },
+    "joep beving liminal": {
+     "url": "https://www.unientradas.es/es/espectaculo/joep-beving-liminal/26-27BevingLimi",
+     "date": "12/06/2027",
+     "venue_name": "Joep Beving. Liminal",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "14,00 EUR",
+     "genre": "Classical"
+    },
+    "juan medina fugaz": {
+     "url": "https://www.unientradas.es/es/espectaculo/juan-medina-fugaz/26-27MedinaFugaz",
+     "date": "24/06/2027",
+     "venue_name": "Juan Medina. Fugaz",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "24,00 EUR",
+     "genre": "Classical"
+    },
+    "las migas": {
+     "url": "https://www.unientradas.es/es/espectaculo/las-migas/26-27MigasLas",
+     "date": "03/02/2027",
+     "venue_name": "Las Migas",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "12,00 EUR",
+     "genre": "Classical"
+    },
+    "los secretos": {
+     "url": "https://www.unientradas.es/es/espectaculo/los-secretos/27-28SecretosLos",
+     "date": "25/09/2027",
+     "venue_name": "Los Secretos",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "22,00 EUR",
+     "genre": "Classical"
+    },
+    "manuel lombo piano piano": {
+     "url": "https://www.unientradas.es/es/espectaculo/manuel-lombo-piano-piano/26-27LomboPiano",
+     "date": "28/04/2027",
+     "venue_name": "Manuel Lombo Piano Piano",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "14,00 EUR",
+     "genre": "Classical"
+    },
+    "mariza": {
+     "url": "https://www.unientradas.es/es/espectaculo/mariza/26-27MarizaTerra",
+     "date": "05/06/2027",
+     "venue_name": "Mariza",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "22,00 EUR",
+     "genre": "Classical"
+    },
+    "nick lowe and los straitjackets": {
+     "url": "https://www.unientradas.es/es/espectaculo/nick-lowe-and-los-straitjackets/26-27LoweStrait",
+     "date": "15/06/2027",
+     "venue_name": "Nick Lowe & los Straitjackets",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "15,00 EUR",
+     "genre": "Classical"
+    },
+    "tindersticks": {
+     "url": "https://www.unientradas.es/es/espectaculo/tindersticks/27-28TinderDogRo",
+     "date": "06/12/2027",
+     "venue_name": "Tindersticks",
+     "venue": "Teatro Cervantes",
+     "time": "19:00",
+     "price": "16,00 EUR",
+     "genre": "Classical"
+    },
+    "wim mertens trio": {
+     "url": "https://www.unientradas.es/es/espectaculo/wim-mertens-trio/26-27MertensWTri",
+     "date": "13/06/2027",
+     "venue_name": "Wim Mertens Trío",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "15,00 EUR",
+     "genre": "Classical"
+    },
+    "fe garcia": {
+     "url": "https://www.unientradas.es/es/espectaculo/fe-garcia/26-27GarciaFe",
+     "date": "09/10/2027",
+     "venue_name": "Fé García",
+     "venue": "Teatro Echegaray",
+     "time": "20:00",
+     "price": "18,00 EUR",
+     "genre": "Classical"
+    },
+    "una noche con alma": {
+     "url": "https://www.unientradas.es/es/espectaculo/una-noche-con-alma/26-27JacksonGise",
+     "date": "18/02/2027",
+     "venue_name": "Una Noche con Alma:",
+     "venue": "Teatro Echegaray",
+     "time": "20:00",
+     "price": "24,00 EUR",
+     "genre": "Classical"
+    },
+    "concierto clausura ofm": {
+     "url": "https://www.unientradas.es/es/espectaculo/concierto-clausura-ofm/26-27OFM15",
+     "date": "17-18/06/2027",
+     "venue_name": "Concierto Clausura OFM",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "12,00 EUR",
+     "genre": "Classical"
+    },
+    "concierto ofm programa 10": {
+     "url": "https://www.unientradas.es/es/espectaculo/concierto-ofm-programa-10/26-27OFM10",
+     "date": "01-02/04/2027",
+     "venue_name": "Concierto OFM Programa 10",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "10,00 EUR",
+     "genre": "Classical"
+    },
+    "concierto ofm programa 11": {
+     "url": "https://www.unientradas.es/es/espectaculo/concierto-ofm-programa-11/26-27OFM11",
+     "date": "08-09/04/2027",
+     "venue_name": "Concierto OFM Programa 11",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "10,00 EUR",
+     "genre": "Classical"
+    },
+    "concierto ofm programa 12": {
+     "url": "https://www.unientradas.es/es/espectaculo/concierto-ofm-programa-12/26-27OFM12",
+     "date": "29-30/04/2027",
+     "venue_name": "Concierto OFM Programa 12",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "10,00 EUR",
+     "genre": "Classical"
+    },
+    "concierto ofm programa 13": {
+     "url": "https://www.unientradas.es/es/espectaculo/concierto-ofm-programa-13/26-27OFM13",
+     "date": "06-07/05/2027",
+     "venue_name": "Concierto OFM Programa 13",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "10,00 EUR",
+     "genre": "Classical"
+    },
+    "concierto ofm programa 14": {
+     "url": "https://www.unientradas.es/es/espectaculo/concierto-ofm-programa-14/26-27OFM14",
+     "date": "10-11/06/2027",
+     "venue_name": "Concierto OFM Programa 14",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "10,00 EUR",
+     "genre": "Classical"
+    },
+    "concierto ofm programa 7": {
+     "url": "https://www.unientradas.es/es/espectaculo/concierto-ofm-programa-7/26-27FM07",
+     "date": "04-05/02/2027",
+     "venue_name": "Concierto OFM Programa 7",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "10,00 EUR",
+     "genre": "Classical"
+    },
+    "concierto ofm programa 8": {
+     "url": "https://www.unientradas.es/es/espectaculo/concierto-ofm-programa-8/26-27OFM08",
+     "date": "11-12/03/2027",
+     "venue_name": "Concierto OFM Programa 8",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "12,00 EUR",
+     "genre": "Classical"
+    },
+    "concierto semana santa ofm": {
+     "url": "https://www.unientradas.es/es/espectaculo/concierto-semana-santa-ofm/26-27OFM09",
+     "date": "18-19/03/2027",
+     "venue_name": "Concierto Semana Santa OFM",
+     "venue": "Teatro Cervantes",
+     "time": "20:00",
+     "price": "12,00 EUR",
+     "genre": "Classical"
+    },
+    "terral 2027": {
+     "url": "https://www.unientradas.es/es/espectaculo/terral-2027/TERRAL27",
+     "date": "27/06/2027",
+     "venue_name": "Terral 2027",
+     "venue": "Teatro Cervantes",
+     "time": "23:59",
+     "price": "14,00 EUR",
+     "genre": "Classical"
+    },
+    "el bateo y la gran via": {
+     "url": "https://www.unientradas.es/es/espectaculo/el-bateo-y-la-gran-via/26-27BateoVia",
+     "date": "02/05/2027",
+     "venue_name": "El Bateo y la Gran Vía",
+     "venue": "Teatro Cervantes",
+     "time": "19:00",
+     "price": "7,00 EUR",
+     "genre": "Classical"
+    },
+    "la del soto del parral": {
+     "url": "https://www.unientradas.es/es/espectaculo/la-del-soto-del-parral/27-28SotoParral",
+     "date": "17/10/2027",
+     "venue_name": "La del Soto del Parral",
+     "venue": "Teatro Cervantes",
+     "time": "19:00",
+     "price": "7,00 EUR",
+     "genre": "Classical"
+    },
+    "la dolorosa y antologia de la zarzuela": {
+     "url": "https://www.unientradas.es/es/espectaculo/la-dolorosa-y-antologia-de-la-zarzuela/26-27DolorosAnt",
+     "date": "28/03/2027",
+     "venue_name": "La Dolorosa y Antología de la Zarzuela",
+     "venue": "Teatro Cervantes",
+     "time": "19:00",
+     "price": "7,00 EUR",
+     "genre": "Classical"
+    },
+    "las leandras": {
+     "url": "https://www.unientradas.es/es/espectaculo/las-leandras/27-28LeandrasLas",
+     "date": "12/12/2027",
+     "venue_name": "Las Leandras",
+     "venue": "Teatro Cervantes",
+     "time": "19:00",
+     "price": "7,00 EUR",
+     "genre": "Classical"
+    }
+   }
+  }
+ },
+ "generated": "2026-12-27"
+}
