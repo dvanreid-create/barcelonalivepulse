@@ -17,4 +17,4 @@ Disallow: /tiles-live.json
 Disallow: /talent.json
 Disallow: /stats.json
 
-Sitemap: https://barcelonalivepulse.com/sitemap.xml
+Sitemap: https://malagalivepulse.com/sitemap.xml
