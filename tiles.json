@@ -299,7 +299,7 @@
    }
   },
   {
-   "photo": "/assets/tiles/ext-e9335fe5961d4382.jpg",
+   "photo": "/assets/tiles/ext-54d70da380f438ba.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -312,47 +312,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Villancicos Navideños (Candlelight)",
-   "headBottom": true,
-   "expires": "2026-12-27",
-   "sub": {
-    "en": "Sun 27 Dec · Reial Cercle Artístic · Barcelona",
-    "es": "Dom 27 dic · Reial Cercle Artístic · Barcelona",
-    "de": "So 27 Dez · Reial Cercle Artístic · Barcelona",
-    "fr": "dim. 27 déc. · Reial Cercle Artístic · Barcelona",
-    "sv": "sön 27 dec · Reial Cercle Artístic · Barcelona",
-    "no": "søn 27 des · Reial Cercle Artístic · Barcelona",
-    "da": "søn 27 dec · Reial Cercle Artístic · Barcelona",
-    "fi": "su 27 jouluk. · Reial Cercle Artístic · Barcelona"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=651698&u=https%3A%2F%2Ffeverup.com%2Fm%2F651698&subId1=barcelona&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-0ce58bfefe254661.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "Concierto de Navidad y Año Nuevo (Candlelight)",
+   "head": "Concierto de Navidad y Año Nuevo Candlelight",
    "headBottom": true,
    "expires": "2027-01-01",
    "sub": {
@@ -379,7 +339,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
+   "photo": "/assets/tiles/ext-4cfa2731fa4936a0.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -392,7 +352,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Lo Mejor de Ennio Morricone (Candlelight)",
+   "head": "Lo Mejor de Ennio Morricone Candlelight",
    "headBottom": true,
    "expires": "2027-01-02",
    "sub": {
@@ -419,7 +379,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -432,7 +392,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Tributo a Ariana Grande (Candlelight)",
+   "head": "Tributo a Ariana Grande Candlelight",
    "headBottom": true,
    "expires": "2027-01-02",
    "sub": {
@@ -459,7 +419,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-54d70da380f438ba.jpg",
+   "photo": "/assets/tiles/ext-e9335fe5961d4382.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -472,7 +432,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Tributo a Taylor Swift (Candlelight)",
+   "head": "Tributo a Taylor Swift Candlelight",
    "headBottom": true,
    "expires": "2027-01-03",
    "sub": {
@@ -499,7 +459,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-4cfa2731fa4936a0.jpg",
+   "photo": "/assets/tiles/ext-0ce58bfefe254661.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -512,7 +472,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "El Señor de los Anillos (Candlelight)",
+   "head": "El Señor de los Anillos Candlelight",
    "headBottom": true,
    "expires": "2027-01-03",
    "sub": {
@@ -552,7 +512,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Coldplay vs. Imagine Dragons (Candlelight)",
+   "head": "Coldplay vs. Imagine Dragons Candlelight",
    "headBottom": true,
    "expires": "2027-01-08",
    "sub": {
@@ -592,7 +552,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Las Cuatro Estaciones de Vivaldi (Candlelight)",
+   "head": "Las Cuatro Estaciones de Vivaldi Candlelight",
    "headBottom": true,
    "expires": "2027-01-08",
    "sub": {
@@ -632,7 +592,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Tributo a Hans Zimmer (Candlelight)",
+   "head": "Tributo a Hans Zimmer Candlelight",
    "headBottom": true,
    "expires": "2027-01-09",
    "sub": {
@@ -659,7 +619,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-7d18f5a65e425243.jpg",
+   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -672,7 +632,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Tributo a Metallica (Candlelight)",
+   "head": "Tributo a Metallica Candlelight",
    "headBottom": true,
    "expires": "2027-01-09",
    "sub": {
@@ -699,6 +659,46 @@
    "credit": null
   },
   {
+   "photo": "/assets/tiles/ext-7d18f5a65e425243.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "El Señor de los Anillos Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-09",
+   "sub": {
+    "en": "Sat 9 Jan · Seminari Conciliar · Barcelona",
+    "es": "Sáb 9 ene · Seminari Conciliar · Barcelona",
+    "de": "Sa 9 Jan · Seminari Conciliar · Barcelona",
+    "fr": "sam. 9 janv. · Seminari Conciliar · Barcelona",
+    "sv": "lör 9 jan · Seminari Conciliar · Barcelona",
+    "no": "lør 9 jan · Seminari Conciliar · Barcelona",
+    "da": "lør 9 jan · Seminari Conciliar · Barcelona",
+    "fi": "la 9 tammik. · Seminari Conciliar · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=524095&u=https%3A%2F%2Ffeverup.com%2Fm%2F524095&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
    "photo": "/assets/tiles/ext-5dbfa33da7e00c7d.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
@@ -712,7 +712,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Queen vs. ABBA (Candlelight)",
+   "head": "Queen vs. ABBA Candlelight",
    "headBottom": true,
    "expires": "2027-01-09",
    "sub": {
@@ -739,7 +739,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-a51c81e7cdd1415d.jpg",
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -752,7 +752,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Tributo a Joe Hisaishi (Candlelight)",
+   "head": "Tributo a Joe Hisaishi Candlelight",
    "headBottom": true,
    "expires": "2027-01-09",
    "sub": {
@@ -779,7 +779,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-0ce58bfefe254661.jpg",
+   "photo": "/assets/tiles/ext-5dbfa33da7e00c7d.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -792,7 +792,87 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Tributo a Joan Manuel Serrat (Candlelight)",
+   "head": "La Ley Innata Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-09",
+   "sub": {
+    "en": "Sat 9 Jan · Museo del Agua y el Textil · Manresa",
+    "es": "Sáb 9 ene · Museo del Agua y el Textil · Manresa",
+    "de": "Sa 9 Jan · Museo del Agua y el Textil · Manresa",
+    "fr": "sam. 9 janv. · Museo del Agua y el Textil · Manresa",
+    "sv": "lör 9 jan · Museo del Agua y el Textil · Manresa",
+    "no": "lør 9 jan · Museo del Agua y el Textil · Manresa",
+    "da": "lør 9 jan · Museo del Agua y el Textil · Manresa",
+    "fi": "la 9 tammik. · Museo del Agua y el Textil · Manresa"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=794336&u=https%3A%2F%2Ffeverup.com%2Fm%2F794336&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-5dbfa33da7e00c7d.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Queen vs. ABBA Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-09",
+   "sub": {
+    "en": "Sat 9 Jan · Museo del Agua y el Textil · Manresa",
+    "es": "Sáb 9 ene · Museo del Agua y el Textil · Manresa",
+    "de": "Sa 9 Jan · Museo del Agua y el Textil · Manresa",
+    "fr": "sam. 9 janv. · Museo del Agua y el Textil · Manresa",
+    "sv": "lör 9 jan · Museo del Agua y el Textil · Manresa",
+    "no": "lør 9 jan · Museo del Agua y el Textil · Manresa",
+    "da": "lør 9 jan · Museo del Agua y el Textil · Manresa",
+    "fi": "la 9 tammik. · Museo del Agua y el Textil · Manresa"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=494522&u=https%3A%2F%2Ffeverup.com%2Fm%2F494522&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-5dbfa33da7e00c7d.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Joan Manuel Serrat Candlelight",
    "headBottom": true,
    "expires": "2027-01-10",
    "sub": {
@@ -819,7 +899,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-5dbfa33da7e00c7d.jpg",
+   "photo": "/assets/tiles/ext-e9335fe5961d4382.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -832,7 +912,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "La Ley Innata (Candlelight)",
+   "head": "La ley innata Candlelight",
    "headBottom": true,
    "expires": "2027-01-10",
    "sub": {
@@ -859,7 +939,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-54d70da380f438ba.jpg",
+   "photo": "/assets/tiles/ext-a51c81e7cdd1415d.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -872,7 +952,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Lo Mejor de los 80 (Candlelight)",
+   "head": "Lo Mejor de los 80 Candlelight",
    "headBottom": true,
    "expires": "2027-01-10",
    "sub": {
@@ -899,7 +979,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-7d18f5a65e425243.jpg",
+   "photo": "/assets/tiles/ext-e9335fe5961d4382.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -912,7 +992,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Coldplay & Imagine Dragons (Candlelight)",
+   "head": "Coldplay & Imagine Dragons Candlelight",
    "headBottom": true,
    "expires": "2027-01-10",
    "sub": {
@@ -939,7 +1019,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-5dbfa33da7e00c7d.jpg",
+   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -952,7 +1032,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Tributo a The Beatles (Candlelight)",
+   "head": "Tributo a The Beatles Candlelight",
    "headBottom": true,
    "expires": "2027-01-15",
    "sub": {
@@ -979,7 +1059,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-0ce58bfefe254661.jpg",
+   "photo": "/assets/tiles/ext-7d18f5a65e425243.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -992,7 +1072,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Tributo a Elton John (Candlelight)",
+   "head": "Tributo a Elton John Candlelight",
    "headBottom": true,
    "expires": "2027-01-15",
    "sub": {
@@ -1019,7 +1099,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
+   "photo": "/assets/tiles/ext-0ce58bfefe254661.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -1032,7 +1112,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Tributo a Queen (Candlelight)",
+   "head": "Tributo a Queen Candlelight",
    "headBottom": true,
    "expires": "2027-01-15",
    "sub": {
@@ -1059,7 +1139,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-a51c81e7cdd1415d.jpg",
+   "photo": "/assets/tiles/ext-54d70da380f438ba.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -1072,18 +1152,18 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Momentos Musicales de Mozart (Candlelight)",
+   "head": "Momentos Musicales de Mozart Candlelight",
    "headBottom": true,
    "expires": "2027-01-15",
    "sub": {
-    "en": "Fri 15 Jan · Cripta Gaudí, La Colònia Güell · Santa Coloma de Cervelló",
-    "es": "Vie 15 ene · Cripta Gaudí, La Colònia Güell · Santa Coloma de Cervelló",
-    "de": "Fr 15 Jan · Cripta Gaudí, La Colònia Güell · Santa Coloma de Cervelló",
-    "fr": "ven. 15 janv. · Cripta Gaudí, La Colònia Güell · Santa Coloma de Cervelló",
-    "sv": "fre 15 jan · Cripta Gaudí, La Colònia Güell · Santa Coloma de Cervelló",
-    "no": "fre 15 jan · Cripta Gaudí, La Colònia Güell · Santa Coloma de Cervelló",
-    "da": "fre 15 jan · Cripta Gaudí, La Colònia Güell · Santa Coloma de Cervelló",
-    "fi": "pe 15 tammik. · Cripta Gaudí, La Colònia Güell · Santa Coloma de Cervelló"
+    "en": "Fri 15 Jan · Cripta Gaudí · La Colònia Güell",
+    "es": "Vie 15 ene · Cripta Gaudí · La Colònia Güell",
+    "de": "Fr 15 Jan · Cripta Gaudí · La Colònia Güell",
+    "fr": "ven. 15 janv. · Cripta Gaudí · La Colònia Güell",
+    "sv": "fre 15 jan · Cripta Gaudí · La Colònia Güell",
+    "no": "fre 15 jan · Cripta Gaudí · La Colònia Güell",
+    "da": "fre 15 jan · Cripta Gaudí · La Colònia Güell",
+    "fi": "pe 15 tammik. · Cripta Gaudí · La Colònia Güell"
    },
    "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=127977&u=https%3A%2F%2Ffeverup.com%2Fm%2F127977&subId1=barcelona&intsrc=CATF_15532",
    "cta": {
@@ -1099,7 +1179,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -1112,7 +1192,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Tributo a Mecano (Candlelight)",
+   "head": "Tributo a Mecano Candlelight",
    "headBottom": true,
    "expires": "2027-01-16",
    "sub": {
@@ -1152,7 +1232,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Lo Mejor de Hans Zimmer (Candlelight)",
+   "head": "Lo Mejor de Hans Zimmer Candlelight",
    "headBottom": true,
    "expires": "2027-01-16",
    "sub": {
@@ -1179,7 +1259,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-a51c81e7cdd1415d.jpg",
+   "photo": "/assets/tiles/ext-5dbfa33da7e00c7d.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -1192,7 +1272,7 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Historia del Pop (Candlelight)",
+   "head": "Historia del Pop Candlelight",
    "headBottom": true,
    "expires": "2027-01-16",
    "sub": {
@@ -1219,6 +1299,86 @@
    "credit": null
   },
   {
+   "photo": "/assets/tiles/ext-54d70da380f438ba.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Ariana Grande Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-16",
+   "sub": {
+    "en": "Sat 16 Jan · Seminari Conciliar · Barcelona",
+    "es": "Sáb 16 ene · Seminari Conciliar · Barcelona",
+    "de": "Sa 16 Jan · Seminari Conciliar · Barcelona",
+    "fr": "sam. 16 janv. · Seminari Conciliar · Barcelona",
+    "sv": "lör 16 jan · Seminari Conciliar · Barcelona",
+    "no": "lør 16 jan · Seminari Conciliar · Barcelona",
+    "da": "lør 16 jan · Seminari Conciliar · Barcelona",
+    "fi": "la 16 tammik. · Seminari Conciliar · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=784738&u=https%3A%2F%2Ffeverup.com%2Fm%2F784738&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a The Beatles Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-18",
+   "sub": {
+    "en": "Mon 18 Jan · Iglesia del Sagrado Corazón · Barcelona",
+    "es": "Lun 18 ene · Iglesia del Sagrado Corazón · Barcelona",
+    "de": "Mo 18 Jan · Iglesia del Sagrado Corazón · Barcelona",
+    "fr": "lun. 18 janv. · Iglesia del Sagrado Corazón · Barcelona",
+    "sv": "mån 18 jan · Iglesia del Sagrado Corazón · Barcelona",
+    "no": "man 18 jan · Iglesia del Sagrado Corazón · Barcelona",
+    "da": "man 18 jan · Iglesia del Sagrado Corazón · Barcelona",
+    "fi": "ma 18 tammik. · Iglesia del Sagrado Corazón · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=641357&u=https%3A%2F%2Ffeverup.com%2Fm%2F641357&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
    "photo": "/assets/tiles/ext-7d18f5a65e425243.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
@@ -1232,20 +1392,20 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Lo Mejor de Ludovico Einaudi (Candlelight)",
+   "head": "Tributo a Elton John Candlelight",
    "headBottom": true,
-   "expires": "2027-01-16",
+   "expires": "2027-01-18",
    "sub": {
-    "en": "Sat 16 Jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
-    "es": "Sáb 16 ene · Espai Cultura Fundació Sabadell 1859 · Sabadell",
-    "de": "Sa 16 Jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
-    "fr": "sam. 16 janv. · Espai Cultura Fundació Sabadell 1859 · Sabadell",
-    "sv": "lör 16 jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
-    "no": "lør 16 jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
-    "da": "lør 16 jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
-    "fi": "la 16 tammik. · Espai Cultura Fundació Sabadell 1859 · Sabadell"
+    "en": "Mon 18 Jan · Parroquia de San Francisco de Sales · Barcelona",
+    "es": "Lun 18 ene · Parroquia de San Francisco de Sales · Barcelona",
+    "de": "Mo 18 Jan · Parroquia de San Francisco de Sales · Barcelona",
+    "fr": "lun. 18 janv. · Parroquia de San Francisco de Sales · Barcelona",
+    "sv": "mån 18 jan · Parroquia de San Francisco de Sales · Barcelona",
+    "no": "man 18 jan · Parroquia de San Francisco de Sales · Barcelona",
+    "da": "man 18 jan · Parroquia de San Francisco de Sales · Barcelona",
+    "fi": "ma 18 tammik. · Parroquia de San Francisco de Sales · Barcelona"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=551008&u=https%3A%2F%2Ffeverup.com%2Fm%2F551008&subId1=barcelona&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=818959&u=https%3A%2F%2Ffeverup.com%2Fm%2F818959&subId1=barcelona&intsrc=CATF_15532",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -1272,180 +1432,20 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Queen vs. The Beatles (Candlelight)",
+   "head": "Tributo a Queen Candlelight",
    "headBottom": true,
-   "expires": "2027-01-16",
+   "expires": "2027-01-18",
    "sub": {
-    "en": "Sat 16 Jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
-    "es": "Sáb 16 ene · Espai Cultura Fundació Sabadell 1859 · Sabadell",
-    "de": "Sa 16 Jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
-    "fr": "sam. 16 janv. · Espai Cultura Fundació Sabadell 1859 · Sabadell",
-    "sv": "lör 16 jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
-    "no": "lør 16 jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
-    "da": "lør 16 jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
-    "fi": "la 16 tammik. · Espai Cultura Fundació Sabadell 1859 · Sabadell"
+    "en": "Mon 18 Jan · Iglesia del Sagrado Corazón · Barcelona",
+    "es": "Lun 18 ene · Iglesia del Sagrado Corazón · Barcelona",
+    "de": "Mo 18 Jan · Iglesia del Sagrado Corazón · Barcelona",
+    "fr": "lun. 18 janv. · Iglesia del Sagrado Corazón · Barcelona",
+    "sv": "mån 18 jan · Iglesia del Sagrado Corazón · Barcelona",
+    "no": "man 18 jan · Iglesia del Sagrado Corazón · Barcelona",
+    "da": "man 18 jan · Iglesia del Sagrado Corazón · Barcelona",
+    "fi": "ma 18 tammik. · Iglesia del Sagrado Corazón · Barcelona"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=656826&u=https%3A%2F%2Ffeverup.com%2Fm%2F656826&subId1=barcelona&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-0ce58bfefe254661.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "Ed Sheeran vs. Coldplay (Candlelight)",
-   "headBottom": true,
-   "expires": "2027-01-17",
-   "sub": {
-    "en": "Sun 17 Jan · Real Círculo Artístico · Barcelona",
-    "es": "Dom 17 ene · Real Círculo Artístico · Barcelona",
-    "de": "So 17 Jan · Real Círculo Artístico · Barcelona",
-    "fr": "dim. 17 janv. · Real Círculo Artístico · Barcelona",
-    "sv": "sön 17 jan · Real Círculo Artístico · Barcelona",
-    "no": "søn 17 jan · Real Círculo Artístico · Barcelona",
-    "da": "søn 17 jan · Real Círculo Artístico · Barcelona",
-    "fi": "su 17 tammik. · Real Círculo Artístico · Barcelona"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=592334&u=https%3A%2F%2Ffeverup.com%2Fm%2F592334&subId1=barcelona&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "Queen & ABBA (Candlelight)",
-   "headBottom": true,
-   "expires": "2027-01-17",
-   "sub": {
-    "en": "Sun 17 Jan · Real Círculo Artístico · Barcelona",
-    "es": "Dom 17 ene · Real Círculo Artístico · Barcelona",
-    "de": "So 17 Jan · Real Círculo Artístico · Barcelona",
-    "fr": "dim. 17 janv. · Real Círculo Artístico · Barcelona",
-    "sv": "sön 17 jan · Real Círculo Artístico · Barcelona",
-    "no": "søn 17 jan · Real Círculo Artístico · Barcelona",
-    "da": "søn 17 jan · Real Círculo Artístico · Barcelona",
-    "fi": "su 17 tammik. · Real Círculo Artístico · Barcelona"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=144439&u=https%3A%2F%2Ffeverup.com%2Fm%2F144439&subId1=barcelona&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-0ce58bfefe254661.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "Tributo a Joan Manuel Serrat (Candlelight)",
-   "headBottom": true,
-   "expires": "2027-01-23",
-   "sub": {
-    "en": "Sat 23 Jan · Real Círculo Artístico · Barcelona",
-    "es": "Sáb 23 ene · Real Círculo Artístico · Barcelona",
-    "de": "Sa 23 Jan · Real Círculo Artístico · Barcelona",
-    "fr": "sam. 23 janv. · Real Círculo Artístico · Barcelona",
-    "sv": "lör 23 jan · Real Círculo Artístico · Barcelona",
-    "no": "lør 23 jan · Real Círculo Artístico · Barcelona",
-    "da": "lør 23 jan · Real Círculo Artístico · Barcelona",
-    "fi": "la 23 tammik. · Real Círculo Artístico · Barcelona"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=254810&u=https%3A%2F%2Ffeverup.com%2Fm%2F254810&subId1=barcelona&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "Tributo a Mecano (Candlelight)",
-   "headBottom": true,
-   "expires": "2027-02-05",
-   "sub": {
-    "en": "Fri 5 Feb · Real Círculo Artístico · Barcelona",
-    "es": "Vie 5 feb · Real Círculo Artístico · Barcelona",
-    "de": "Fr 5 Feb · Real Círculo Artístico · Barcelona",
-    "fr": "ven. 5 févr. · Real Círculo Artístico · Barcelona",
-    "sv": "fre 5 feb · Real Círculo Artístico · Barcelona",
-    "no": "fre 5 feb · Real Círculo Artístico · Barcelona",
-    "da": "fre 5 feb · Real Círculo Artístico · Barcelona",
-    "fi": "pe 5 helmik. · Real Círculo Artístico · Barcelona"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=257954&u=https%3A%2F%2Ffeverup.com%2Fm%2F257954&subId1=barcelona&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=394589&u=https%3A%2F%2Ffeverup.com%2Fm%2F394589&subId1=barcelona&intsrc=CATF_15532",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -1472,20 +1472,100 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Tributo a Queen (Candlelight)",
+   "head": "Tributo a Mecano Candlelight",
    "headBottom": true,
-   "expires": "2027-02-05",
+   "expires": "2027-01-19",
    "sub": {
-    "en": "Fri 5 Feb · Iglesia del Sagrado Corazón · Barcelona",
-    "es": "Vie 5 feb · Iglesia del Sagrado Corazón · Barcelona",
-    "de": "Fr 5 Feb · Iglesia del Sagrado Corazón · Barcelona",
-    "fr": "ven. 5 févr. · Iglesia del Sagrado Corazón · Barcelona",
-    "sv": "fre 5 feb · Iglesia del Sagrado Corazón · Barcelona",
-    "no": "fre 5 feb · Iglesia del Sagrado Corazón · Barcelona",
-    "da": "fre 5 feb · Iglesia del Sagrado Corazón · Barcelona",
-    "fi": "pe 5 helmik. · Iglesia del Sagrado Corazón · Barcelona"
+    "en": "Tue 19 Jan · Real Círculo Artístico · Barcelona",
+    "es": "Mar 19 ene · Real Círculo Artístico · Barcelona",
+    "de": "Di 19 Jan · Real Círculo Artístico · Barcelona",
+    "fr": "mar. 19 janv. · Real Círculo Artístico · Barcelona",
+    "sv": "tis 19 jan · Real Círculo Artístico · Barcelona",
+    "no": "tir 19 jan · Real Círculo Artístico · Barcelona",
+    "da": "tir 19 jan · Real Círculo Artístico · Barcelona",
+    "fi": "ti 19 tammik. · Real Círculo Artístico · Barcelona"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=394589&u=https%3A%2F%2Ffeverup.com%2Fm%2F394589&subId1=barcelona&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=257954&u=https%3A%2F%2Ffeverup.com%2Fm%2F257954&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-f8a96e4bdd82a58e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Lo Mejor de Hans Zimmer Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-19",
+   "sub": {
+    "en": "Tue 19 Jan · Seminari Conciliar · Barcelona",
+    "es": "Mar 19 ene · Seminari Conciliar · Barcelona",
+    "de": "Di 19 Jan · Seminari Conciliar · Barcelona",
+    "fr": "mar. 19 janv. · Seminari Conciliar · Barcelona",
+    "sv": "tis 19 jan · Seminari Conciliar · Barcelona",
+    "no": "tir 19 jan · Seminari Conciliar · Barcelona",
+    "da": "tir 19 jan · Seminari Conciliar · Barcelona",
+    "fi": "ti 19 tammik. · Seminari Conciliar · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=784475&u=https%3A%2F%2Ffeverup.com%2Fm%2F784475&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-5dbfa33da7e00c7d.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Historia del Pop Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-19",
+   "sub": {
+    "en": "Tue 19 Jan · Real Círculo Artístico · Barcelona",
+    "es": "Mar 19 ene · Real Círculo Artístico · Barcelona",
+    "de": "Di 19 Jan · Real Círculo Artístico · Barcelona",
+    "fr": "mar. 19 janv. · Real Círculo Artístico · Barcelona",
+    "sv": "tis 19 jan · Real Círculo Artístico · Barcelona",
+    "no": "tir 19 jan · Real Círculo Artístico · Barcelona",
+    "da": "tir 19 jan · Real Círculo Artístico · Barcelona",
+    "fi": "ti 19 tammik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=394483&u=https%3A%2F%2Ffeverup.com%2Fm%2F394483&subId1=barcelona&intsrc=CATF_15532",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -1512,60 +1592,20 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Coldplay vs. Imagine Dragons (Candlelight)",
+   "head": "Tributo a Ariana Grande Candlelight",
    "headBottom": true,
-   "expires": "2027-02-05",
+   "expires": "2027-01-19",
    "sub": {
-    "en": "Fri 5 Feb · Iglesia del Sagrado Corazón · Barcelona",
-    "es": "Vie 5 feb · Iglesia del Sagrado Corazón · Barcelona",
-    "de": "Fr 5 Feb · Iglesia del Sagrado Corazón · Barcelona",
-    "fr": "ven. 5 févr. · Iglesia del Sagrado Corazón · Barcelona",
-    "sv": "fre 5 feb · Iglesia del Sagrado Corazón · Barcelona",
-    "no": "fre 5 feb · Iglesia del Sagrado Corazón · Barcelona",
-    "da": "fre 5 feb · Iglesia del Sagrado Corazón · Barcelona",
-    "fi": "pe 5 helmik. · Iglesia del Sagrado Corazón · Barcelona"
+    "en": "Tue 19 Jan · Seminari Conciliar · Barcelona",
+    "es": "Mar 19 ene · Seminari Conciliar · Barcelona",
+    "de": "Di 19 Jan · Seminari Conciliar · Barcelona",
+    "fr": "mar. 19 janv. · Seminari Conciliar · Barcelona",
+    "sv": "tis 19 jan · Seminari Conciliar · Barcelona",
+    "no": "tir 19 jan · Seminari Conciliar · Barcelona",
+    "da": "tir 19 jan · Seminari Conciliar · Barcelona",
+    "fi": "ti 19 tammik. · Seminari Conciliar · Barcelona"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=394591&u=https%3A%2F%2Ffeverup.com%2Fm%2F394591&subId1=barcelona&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-0ce58bfefe254661.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "Tributo a Elton John (Candlelight)",
-   "headBottom": true,
-   "expires": "2027-02-05",
-   "sub": {
-    "en": "Fri 5 Feb · Parroquia de San Francisco de Sales · Barcelona",
-    "es": "Vie 5 feb · Parroquia de San Francisco de Sales · Barcelona",
-    "de": "Fr 5 Feb · Parroquia de San Francisco de Sales · Barcelona",
-    "fr": "ven. 5 févr. · Parroquia de San Francisco de Sales · Barcelona",
-    "sv": "fre 5 feb · Parroquia de San Francisco de Sales · Barcelona",
-    "no": "fre 5 feb · Parroquia de San Francisco de Sales · Barcelona",
-    "da": "fre 5 feb · Parroquia de San Francisco de Sales · Barcelona",
-    "fi": "pe 5 helmik. · Parroquia de San Francisco de Sales · Barcelona"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=818959&u=https%3A%2F%2Ffeverup.com%2Fm%2F818959&subId1=barcelona&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=784738&u=https%3A%2F%2Ffeverup.com%2Fm%2F784738&subId1=barcelona&intsrc=CATF_15532",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -1592,20 +1632,20 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Historia del Pop (Candlelight)",
+   "head": "Lo Mejor de Ludovico Einaudi Candlelight",
    "headBottom": true,
-   "expires": "2027-02-07",
+   "expires": "2027-01-19",
    "sub": {
-    "en": "Sun 7 Feb · Real Círculo Artístico · Barcelona",
-    "es": "Dom 7 feb · Real Círculo Artístico · Barcelona",
-    "de": "So 7 Feb · Real Círculo Artístico · Barcelona",
-    "fr": "dim. 7 févr. · Real Círculo Artístico · Barcelona",
-    "sv": "sön 7 feb · Real Círculo Artístico · Barcelona",
-    "no": "søn 7 feb · Real Círculo Artístico · Barcelona",
-    "da": "søn 7 feb · Real Círculo Artístico · Barcelona",
-    "fi": "su 7 helmik. · Real Círculo Artístico · Barcelona"
+    "en": "Tue 19 Jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
+    "es": "Mar 19 ene · Espai Cultura Fundació Sabadell 1859 · Sabadell",
+    "de": "Di 19 Jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
+    "fr": "mar. 19 janv. · Espai Cultura Fundació Sabadell 1859 · Sabadell",
+    "sv": "tis 19 jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
+    "no": "tir 19 jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
+    "da": "tir 19 jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
+    "fi": "ti 19 tammik. · Espai Cultura Fundació Sabadell 1859 · Sabadell"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=394483&u=https%3A%2F%2Ffeverup.com%2Fm%2F394483&subId1=barcelona&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=551008&u=https%3A%2F%2Ffeverup.com%2Fm%2F551008&subId1=barcelona&intsrc=CATF_15532",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -1619,7 +1659,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
+   "photo": "/assets/tiles/ext-e9335fe5961d4382.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -1632,18 +1672,458 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Lo Mejor de Ennio Morricone (Candlelight)",
+   "head": "Queen vs. The Beatles Candlelight",
    "headBottom": true,
-   "expires": "2027-02-07",
+   "expires": "2027-01-19",
    "sub": {
-    "en": "Sun 7 Feb · Seminari Conciliar · Barcelona",
-    "es": "Dom 7 feb · Seminari Conciliar · Barcelona",
-    "de": "So 7 Feb · Seminari Conciliar · Barcelona",
-    "fr": "dim. 7 févr. · Seminari Conciliar · Barcelona",
-    "sv": "sön 7 feb · Seminari Conciliar · Barcelona",
-    "no": "søn 7 feb · Seminari Conciliar · Barcelona",
-    "da": "søn 7 feb · Seminari Conciliar · Barcelona",
-    "fi": "su 7 helmik. · Seminari Conciliar · Barcelona"
+    "en": "Tue 19 Jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
+    "es": "Mar 19 ene · Espai Cultura Fundació Sabadell 1859 · Sabadell",
+    "de": "Di 19 Jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
+    "fr": "mar. 19 janv. · Espai Cultura Fundació Sabadell 1859 · Sabadell",
+    "sv": "tis 19 jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
+    "no": "tir 19 jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
+    "da": "tir 19 jan · Espai Cultura Fundació Sabadell 1859 · Sabadell",
+    "fi": "ti 19 tammik. · Espai Cultura Fundació Sabadell 1859 · Sabadell"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=656826&u=https%3A%2F%2Ffeverup.com%2Fm%2F656826&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Ed Sheeran & Coldplay Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-20",
+   "sub": {
+    "en": "Wed 20 Jan · Real Círculo Artístico · Barcelona",
+    "es": "Mié 20 ene · Real Círculo Artístico · Barcelona",
+    "de": "Mi 20 Jan · Real Círculo Artístico · Barcelona",
+    "fr": "mer. 20 janv. · Real Círculo Artístico · Barcelona",
+    "sv": "ons 20 jan · Real Círculo Artístico · Barcelona",
+    "no": "ons 20 jan · Real Círculo Artístico · Barcelona",
+    "da": "ons 20 jan · Real Círculo Artístico · Barcelona",
+    "fi": "ke 20 tammik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=592334&u=https%3A%2F%2Ffeverup.com%2Fm%2F592334&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-7d18f5a65e425243.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Queen & ABBA Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-20",
+   "sub": {
+    "en": "Wed 20 Jan · Real Círculo Artístico · Barcelona",
+    "es": "Mié 20 ene · Real Círculo Artístico · Barcelona",
+    "de": "Mi 20 Jan · Real Círculo Artístico · Barcelona",
+    "fr": "mer. 20 janv. · Real Círculo Artístico · Barcelona",
+    "sv": "ons 20 jan · Real Círculo Artístico · Barcelona",
+    "no": "ons 20 jan · Real Círculo Artístico · Barcelona",
+    "da": "ons 20 jan · Real Círculo Artístico · Barcelona",
+    "fi": "ke 20 tammik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=144439&u=https%3A%2F%2Ffeverup.com%2Fm%2F144439&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-e9335fe5961d4382.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Ludovico Einaudi Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-22",
+   "sub": {
+    "en": "Fri 22 Jan · Parroquia de San Francisco de Sales · Barcelona",
+    "es": "Vie 22 ene · Parroquia de San Francisco de Sales · Barcelona",
+    "de": "Fr 22 Jan · Parroquia de San Francisco de Sales · Barcelona",
+    "fr": "ven. 22 janv. · Parroquia de San Francisco de Sales · Barcelona",
+    "sv": "fre 22 jan · Parroquia de San Francisco de Sales · Barcelona",
+    "no": "fre 22 jan · Parroquia de San Francisco de Sales · Barcelona",
+    "da": "fre 22 jan · Parroquia de San Francisco de Sales · Barcelona",
+    "fi": "pe 22 tammik. · Parroquia de San Francisco de Sales · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=142332&u=https%3A%2F%2Ffeverup.com%2Fm%2F142332&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a ABBA Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-22",
+   "sub": {
+    "en": "Fri 22 Jan · Iglesia del Sagrado Corazón · Barcelona",
+    "es": "Vie 22 ene · Iglesia del Sagrado Corazón · Barcelona",
+    "de": "Fr 22 Jan · Iglesia del Sagrado Corazón · Barcelona",
+    "fr": "ven. 22 janv. · Iglesia del Sagrado Corazón · Barcelona",
+    "sv": "fre 22 jan · Iglesia del Sagrado Corazón · Barcelona",
+    "no": "fre 22 jan · Iglesia del Sagrado Corazón · Barcelona",
+    "da": "fre 22 jan · Iglesia del Sagrado Corazón · Barcelona",
+    "fi": "pe 22 tammik. · Iglesia del Sagrado Corazón · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=404761&u=https%3A%2F%2Ffeverup.com%2Fm%2F404761&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Coldplay Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-22",
+   "sub": {
+    "en": "Fri 22 Jan · Parroquia de San Francisco de Sales · Barcelona",
+    "es": "Vie 22 ene · Parroquia de San Francisco de Sales · Barcelona",
+    "de": "Fr 22 Jan · Parroquia de San Francisco de Sales · Barcelona",
+    "fr": "ven. 22 janv. · Parroquia de San Francisco de Sales · Barcelona",
+    "sv": "fre 22 jan · Parroquia de San Francisco de Sales · Barcelona",
+    "no": "fre 22 jan · Parroquia de San Francisco de Sales · Barcelona",
+    "da": "fre 22 jan · Parroquia de San Francisco de Sales · Barcelona",
+    "fi": "pe 22 tammik. · Parroquia de San Francisco de Sales · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=140984&u=https%3A%2F%2Ffeverup.com%2Fm%2F140984&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-5dbfa33da7e00c7d.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Joan Manuel Serrat Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-23",
+   "sub": {
+    "en": "Sat 23 Jan · Real Círculo Artístico · Barcelona",
+    "es": "Sáb 23 ene · Real Círculo Artístico · Barcelona",
+    "de": "Sa 23 Jan · Real Círculo Artístico · Barcelona",
+    "fr": "sam. 23 janv. · Real Círculo Artístico · Barcelona",
+    "sv": "lör 23 jan · Real Círculo Artístico · Barcelona",
+    "no": "lør 23 jan · Real Círculo Artístico · Barcelona",
+    "da": "lør 23 jan · Real Círculo Artístico · Barcelona",
+    "fi": "la 23 tammik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=254810&u=https%3A%2F%2Ffeverup.com%2Fm%2F254810&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-e9335fe5961d4382.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Queen vs. The Beatles Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-23",
+   "sub": {
+    "en": "Sat 23 Jan · Palau de la Música Catalana · Barcelona",
+    "es": "Sáb 23 ene · Palau de la Música Catalana · Barcelona",
+    "de": "Sa 23 Jan · Palau de la Música Catalana · Barcelona",
+    "fr": "sam. 23 janv. · Palau de la Música Catalana · Barcelona",
+    "sv": "lör 23 jan · Palau de la Música Catalana · Barcelona",
+    "no": "lør 23 jan · Palau de la Música Catalana · Barcelona",
+    "da": "lør 23 jan · Palau de la Música Catalana · Barcelona",
+    "fi": "la 23 tammik. · Palau de la Música Catalana · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=641348&u=https%3A%2F%2Ffeverup.com%2Fm%2F641348&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-5dbfa33da7e00c7d.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Peaky Blinders Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-23",
+   "sub": {
+    "en": "Sat 23 Jan · Seminari Conciliar · Barcelona",
+    "es": "Sáb 23 ene · Seminari Conciliar · Barcelona",
+    "de": "Sa 23 Jan · Seminari Conciliar · Barcelona",
+    "fr": "sam. 23 janv. · Seminari Conciliar · Barcelona",
+    "sv": "lör 23 jan · Seminari Conciliar · Barcelona",
+    "no": "lør 23 jan · Seminari Conciliar · Barcelona",
+    "da": "lør 23 jan · Seminari Conciliar · Barcelona",
+    "fi": "la 23 tammik. · Seminari Conciliar · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=842601&u=https%3A%2F%2Ffeverup.com%2Fm%2F842601&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-4cfa2731fa4936a0.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Coldplay e Imagine Dragons Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-23",
+   "sub": {
+    "en": "Sat 23 Jan · Museo del Agua y el Textil · Manresa",
+    "es": "Sáb 23 ene · Museo del Agua y el Textil · Manresa",
+    "de": "Sa 23 Jan · Museo del Agua y el Textil · Manresa",
+    "fr": "sam. 23 janv. · Museo del Agua y el Textil · Manresa",
+    "sv": "lör 23 jan · Museo del Agua y el Textil · Manresa",
+    "no": "lør 23 jan · Museo del Agua y el Textil · Manresa",
+    "da": "lør 23 jan · Museo del Agua y el Textil · Manresa",
+    "fi": "la 23 tammik. · Museo del Agua y el Textil · Manresa"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=494569&u=https%3A%2F%2Ffeverup.com%2Fm%2F494569&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-7d18f5a65e425243.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Michael Jackson Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-23",
+   "sub": {
+    "en": "Sat 23 Jan · Palau de la Música Catalana · Barcelona",
+    "es": "Sáb 23 ene · Palau de la Música Catalana · Barcelona",
+    "de": "Sa 23 Jan · Palau de la Música Catalana · Barcelona",
+    "fr": "sam. 23 janv. · Palau de la Música Catalana · Barcelona",
+    "sv": "lör 23 jan · Palau de la Música Catalana · Barcelona",
+    "no": "lør 23 jan · Palau de la Música Catalana · Barcelona",
+    "da": "lør 23 jan · Palau de la Música Catalana · Barcelona",
+    "fi": "la 23 tammik. · Palau de la Música Catalana · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=679626&u=https%3A%2F%2Ffeverup.com%2Fm%2F679626&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-4cfa2731fa4936a0.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Lo Mejor de Ennio Morricone Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-23",
+   "sub": {
+    "en": "Sat 23 Jan · Seminari Conciliar · Barcelona",
+    "es": "Sáb 23 ene · Seminari Conciliar · Barcelona",
+    "de": "Sa 23 Jan · Seminari Conciliar · Barcelona",
+    "fr": "sam. 23 janv. · Seminari Conciliar · Barcelona",
+    "sv": "lör 23 jan · Seminari Conciliar · Barcelona",
+    "no": "lør 23 jan · Seminari Conciliar · Barcelona",
+    "da": "lør 23 jan · Seminari Conciliar · Barcelona",
+    "fi": "la 23 tammik. · Seminari Conciliar · Barcelona"
    },
    "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=471658&u=https%3A%2F%2Ffeverup.com%2Fm%2F471658&subId1=barcelona&intsrc=CATF_15532",
    "cta": {
@@ -1672,60 +2152,20 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Lo Mejor de Hans Zimmer (Candlelight)",
+   "head": "Tributo a Hans Zimmer Candlelight",
    "headBottom": true,
-   "expires": "2027-02-07",
+   "expires": "2027-01-23",
    "sub": {
-    "en": "Sun 7 Feb · Seminari Conciliar · Barcelona",
-    "es": "Dom 7 feb · Seminari Conciliar · Barcelona",
-    "de": "So 7 Feb · Seminari Conciliar · Barcelona",
-    "fr": "dim. 7 févr. · Seminari Conciliar · Barcelona",
-    "sv": "sön 7 feb · Seminari Conciliar · Barcelona",
-    "no": "søn 7 feb · Seminari Conciliar · Barcelona",
-    "da": "søn 7 feb · Seminari Conciliar · Barcelona",
-    "fi": "su 7 helmik. · Seminari Conciliar · Barcelona"
+    "en": "Sat 23 Jan · Museo del Agua y el Textil · Manresa",
+    "es": "Sáb 23 ene · Museo del Agua y el Textil · Manresa",
+    "de": "Sa 23 Jan · Museo del Agua y el Textil · Manresa",
+    "fr": "sam. 23 janv. · Museo del Agua y el Textil · Manresa",
+    "sv": "lör 23 jan · Museo del Agua y el Textil · Manresa",
+    "no": "lør 23 jan · Museo del Agua y el Textil · Manresa",
+    "da": "lør 23 jan · Museo del Agua y el Textil · Manresa",
+    "fi": "la 23 tammik. · Museo del Agua y el Textil · Manresa"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=784475&u=https%3A%2F%2Ffeverup.com%2Fm%2F784475&subId1=barcelona&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-08fd74879285eff3.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "Las Cuatro Estaciones de Vivaldi (Candlelight)",
-   "headBottom": true,
-   "expires": "2027-02-07",
-   "sub": {
-    "en": "Sun 7 Feb · Parroquia de San Francisco de Sales · Barcelona",
-    "es": "Dom 7 feb · Parroquia de San Francisco de Sales · Barcelona",
-    "de": "So 7 Feb · Parroquia de San Francisco de Sales · Barcelona",
-    "fr": "dim. 7 févr. · Parroquia de San Francisco de Sales · Barcelona",
-    "sv": "sön 7 feb · Parroquia de San Francisco de Sales · Barcelona",
-    "no": "søn 7 feb · Parroquia de San Francisco de Sales · Barcelona",
-    "da": "søn 7 feb · Parroquia de San Francisco de Sales · Barcelona",
-    "fi": "su 7 helmik. · Parroquia de San Francisco de Sales · Barcelona"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=459120&u=https%3A%2F%2Ffeverup.com%2Fm%2F459120&subId1=barcelona&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=494555&u=https%3A%2F%2Ffeverup.com%2Fm%2F494555&subId1=barcelona&intsrc=CATF_15532",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -1752,7 +2192,1127 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Tributo a Joe Hisaishi (Candlelight)",
+   "head": "Lo Mejor de los 80 Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-23",
+   "sub": {
+    "en": "Sat 23 Jan · Real Círculo Artístico · Barcelona",
+    "es": "Sáb 23 ene · Real Círculo Artístico · Barcelona",
+    "de": "Sa 23 Jan · Real Círculo Artístico · Barcelona",
+    "fr": "sam. 23 janv. · Real Círculo Artístico · Barcelona",
+    "sv": "lör 23 jan · Real Círculo Artístico · Barcelona",
+    "no": "lør 23 jan · Real Círculo Artístico · Barcelona",
+    "da": "lør 23 jan · Real Círculo Artístico · Barcelona",
+    "fi": "la 23 tammik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=126750&u=https%3A%2F%2Ffeverup.com%2Fm%2F126750&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Phil Collins Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-24",
+   "sub": {
+    "en": "Sun 24 Jan · Real Círculo Artístico · Barcelona",
+    "es": "Dom 24 ene · Real Círculo Artístico · Barcelona",
+    "de": "So 24 Jan · Real Círculo Artístico · Barcelona",
+    "fr": "dim. 24 janv. · Real Círculo Artístico · Barcelona",
+    "sv": "sön 24 jan · Real Círculo Artístico · Barcelona",
+    "no": "søn 24 jan · Real Círculo Artístico · Barcelona",
+    "da": "søn 24 jan · Real Círculo Artístico · Barcelona",
+    "fi": "su 24 tammik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=533748&u=https%3A%2F%2Ffeverup.com%2Fm%2F533748&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-5dbfa33da7e00c7d.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Queen vs. ABBA Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-24",
+   "sub": {
+    "en": "Sun 24 Jan · Palau de la Música Catalana · Barcelona",
+    "es": "Dom 24 ene · Palau de la Música Catalana · Barcelona",
+    "de": "So 24 Jan · Palau de la Música Catalana · Barcelona",
+    "fr": "dim. 24 janv. · Palau de la Música Catalana · Barcelona",
+    "sv": "sön 24 jan · Palau de la Música Catalana · Barcelona",
+    "no": "søn 24 jan · Palau de la Música Catalana · Barcelona",
+    "da": "søn 24 jan · Palau de la Música Catalana · Barcelona",
+    "fi": "su 24 tammik. · Palau de la Música Catalana · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=641347&u=https%3A%2F%2Ffeverup.com%2Fm%2F641347&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-f8a96e4bdd82a58e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Hans Zimmer Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-24",
+   "sub": {
+    "en": "Sun 24 Jan · Palau de la Música Catalana · Barcelona",
+    "es": "Dom 24 ene · Palau de la Música Catalana · Barcelona",
+    "de": "So 24 Jan · Palau de la Música Catalana · Barcelona",
+    "fr": "dim. 24 janv. · Palau de la Música Catalana · Barcelona",
+    "sv": "sön 24 jan · Palau de la Música Catalana · Barcelona",
+    "no": "søn 24 jan · Palau de la Música Catalana · Barcelona",
+    "da": "søn 24 jan · Palau de la Música Catalana · Barcelona",
+    "fi": "su 24 tammik. · Palau de la Música Catalana · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=405688&u=https%3A%2F%2Ffeverup.com%2Fm%2F405688&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Coldplay Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-29",
+   "sub": {
+    "en": "Fri 29 Jan · Parroquia de San Francisco de Sales · Barcelona",
+    "es": "Vie 29 ene · Parroquia de San Francisco de Sales · Barcelona",
+    "de": "Fr 29 Jan · Parroquia de San Francisco de Sales · Barcelona",
+    "fr": "ven. 29 janv. · Parroquia de San Francisco de Sales · Barcelona",
+    "sv": "fre 29 jan · Parroquia de San Francisco de Sales · Barcelona",
+    "no": "fre 29 jan · Parroquia de San Francisco de Sales · Barcelona",
+    "da": "fre 29 jan · Parroquia de San Francisco de Sales · Barcelona",
+    "fi": "pe 29 tammik. · Parroquia de San Francisco de Sales · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=140984&u=https%3A%2F%2Ffeverup.com%2Fm%2F140984&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-7d18f5a65e425243.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Michael Jackson Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-29",
+   "sub": {
+    "en": "Fri 29 Jan · Paraninfo de la Universidad (UB) · Barcelona",
+    "es": "Vie 29 ene · Paraninfo de la Universidad (UB) · Barcelona",
+    "de": "Fr 29 Jan · Paraninfo de la Universidad (UB) · Barcelona",
+    "fr": "ven. 29 janv. · Paraninfo de la Universidad (UB) · Barcelona",
+    "sv": "fre 29 jan · Paraninfo de la Universidad (UB) · Barcelona",
+    "no": "fre 29 jan · Paraninfo de la Universidad (UB) · Barcelona",
+    "da": "fre 29 jan · Paraninfo de la Universidad (UB) · Barcelona",
+    "fi": "pe 29 tammik. · Paraninfo de la Universidad (UB) · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=800522&u=https%3A%2F%2Ffeverup.com%2Fm%2F800522&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Camarón, Morente y Lola Flores…",
+   "headBottom": true,
+   "expires": "2027-01-29",
+   "sub": {
+    "en": "Fri 29 Jan · Iglesia del Sagrado Corazón · Barcelona",
+    "es": "Vie 29 ene · Iglesia del Sagrado Corazón · Barcelona",
+    "de": "Fr 29 Jan · Iglesia del Sagrado Corazón · Barcelona",
+    "fr": "ven. 29 janv. · Iglesia del Sagrado Corazón · Barcelona",
+    "sv": "fre 29 jan · Iglesia del Sagrado Corazón · Barcelona",
+    "no": "fre 29 jan · Iglesia del Sagrado Corazón · Barcelona",
+    "da": "fre 29 jan · Iglesia del Sagrado Corazón · Barcelona",
+    "fi": "pe 29 tammik. · Iglesia del Sagrado Corazón · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=819078&u=https%3A%2F%2Ffeverup.com%2Fm%2F819078&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Ed Sheeran y Coldplay Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-29",
+   "sub": {
+    "en": "Fri 29 Jan · Paraninfo de la Universidad (UB) · Barcelona",
+    "es": "Vie 29 ene · Paraninfo de la Universidad (UB) · Barcelona",
+    "de": "Fr 29 Jan · Paraninfo de la Universidad (UB) · Barcelona",
+    "fr": "ven. 29 janv. · Paraninfo de la Universidad (UB) · Barcelona",
+    "sv": "fre 29 jan · Paraninfo de la Universidad (UB) · Barcelona",
+    "no": "fre 29 jan · Paraninfo de la Universidad (UB) · Barcelona",
+    "da": "fre 29 jan · Paraninfo de la Universidad (UB) · Barcelona",
+    "fi": "pe 29 tammik. · Paraninfo de la Universidad (UB) · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=707980&u=https%3A%2F%2Ffeverup.com%2Fm%2F707980&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Joe Hisaishi Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-30",
+   "sub": {
+    "en": "Sat 30 Jan · Real Círculo Artístico · Barcelona",
+    "es": "Sáb 30 ene · Real Círculo Artístico · Barcelona",
+    "de": "Sa 30 Jan · Real Círculo Artístico · Barcelona",
+    "fr": "sam. 30 janv. · Real Círculo Artístico · Barcelona",
+    "sv": "lör 30 jan · Real Círculo Artístico · Barcelona",
+    "no": "lør 30 jan · Real Círculo Artístico · Barcelona",
+    "da": "lør 30 jan · Real Círculo Artístico · Barcelona",
+    "fi": "la 30 tammik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=322602&u=https%3A%2F%2Ffeverup.com%2Fm%2F322602&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-54d70da380f438ba.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Leiva Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-30",
+   "sub": {
+    "en": "Sat 30 Jan · Seminari Conciliar · Barcelona",
+    "es": "Sáb 30 ene · Seminari Conciliar · Barcelona",
+    "de": "Sa 30 Jan · Seminari Conciliar · Barcelona",
+    "fr": "sam. 30 janv. · Seminari Conciliar · Barcelona",
+    "sv": "lör 30 jan · Seminari Conciliar · Barcelona",
+    "no": "lør 30 jan · Seminari Conciliar · Barcelona",
+    "da": "lør 30 jan · Seminari Conciliar · Barcelona",
+    "fi": "la 30 tammik. · Seminari Conciliar · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=794527&u=https%3A%2F%2Ffeverup.com%2Fm%2F794527&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Ed Sheeran & Coldplay Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-30",
+   "sub": {
+    "en": "Sat 30 Jan · Real Círculo Artístico · Barcelona",
+    "es": "Sáb 30 ene · Real Círculo Artístico · Barcelona",
+    "de": "Sa 30 Jan · Real Círculo Artístico · Barcelona",
+    "fr": "sam. 30 janv. · Real Círculo Artístico · Barcelona",
+    "sv": "lör 30 jan · Real Círculo Artístico · Barcelona",
+    "no": "lør 30 jan · Real Círculo Artístico · Barcelona",
+    "da": "lør 30 jan · Real Círculo Artístico · Barcelona",
+    "fi": "la 30 tammik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=592334&u=https%3A%2F%2Ffeverup.com%2Fm%2F592334&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "El Señor de los Anillos Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-30",
+   "sub": {
+    "en": "Sat 30 Jan · Seminari Conciliar · Barcelona",
+    "es": "Sáb 30 ene · Seminari Conciliar · Barcelona",
+    "de": "Sa 30 Jan · Seminari Conciliar · Barcelona",
+    "fr": "sam. 30 janv. · Seminari Conciliar · Barcelona",
+    "sv": "lör 30 jan · Seminari Conciliar · Barcelona",
+    "no": "lør 30 jan · Seminari Conciliar · Barcelona",
+    "da": "lør 30 jan · Seminari Conciliar · Barcelona",
+    "fi": "la 30 tammik. · Seminari Conciliar · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=524095&u=https%3A%2F%2Ffeverup.com%2Fm%2F524095&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a U2 Candlelight",
+   "headBottom": true,
+   "expires": "2027-01-31",
+   "sub": {
+    "en": "Sun 31 Jan · Real Círculo Artístico · Barcelona",
+    "es": "Dom 31 ene · Real Círculo Artístico · Barcelona",
+    "de": "So 31 Jan · Real Círculo Artístico · Barcelona",
+    "fr": "dim. 31 janv. · Real Círculo Artístico · Barcelona",
+    "sv": "sön 31 jan · Real Círculo Artístico · Barcelona",
+    "no": "søn 31 jan · Real Círculo Artístico · Barcelona",
+    "da": "søn 31 jan · Real Círculo Artístico · Barcelona",
+    "fi": "su 31 tammik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=592380&u=https%3A%2F%2Ffeverup.com%2Fm%2F592380&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Mecano Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-05",
+   "sub": {
+    "en": "Fri 5 Feb · Real Círculo Artístico · Barcelona",
+    "es": "Vie 5 feb · Real Círculo Artístico · Barcelona",
+    "de": "Fr 5 Feb · Real Círculo Artístico · Barcelona",
+    "fr": "ven. 5 févr. · Real Círculo Artístico · Barcelona",
+    "sv": "fre 5 feb · Real Círculo Artístico · Barcelona",
+    "no": "fre 5 feb · Real Círculo Artístico · Barcelona",
+    "da": "fre 5 feb · Real Círculo Artístico · Barcelona",
+    "fi": "pe 5 helmik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=257954&u=https%3A%2F%2Ffeverup.com%2Fm%2F257954&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-0ce58bfefe254661.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Queen Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-05",
+   "sub": {
+    "en": "Fri 5 Feb · Iglesia del Sagrado Corazón · Barcelona",
+    "es": "Vie 5 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "de": "Fr 5 Feb · Iglesia del Sagrado Corazón · Barcelona",
+    "fr": "ven. 5 févr. · Iglesia del Sagrado Corazón · Barcelona",
+    "sv": "fre 5 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "no": "fre 5 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "da": "fre 5 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "fi": "pe 5 helmik. · Iglesia del Sagrado Corazón · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=394589&u=https%3A%2F%2Ffeverup.com%2Fm%2F394589&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Phil Collins Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-05",
+   "sub": {
+    "en": "Fri 5 Feb · Real Círculo Artístico · Barcelona",
+    "es": "Vie 5 feb · Real Círculo Artístico · Barcelona",
+    "de": "Fr 5 Feb · Real Círculo Artístico · Barcelona",
+    "fr": "ven. 5 févr. · Real Círculo Artístico · Barcelona",
+    "sv": "fre 5 feb · Real Círculo Artístico · Barcelona",
+    "no": "fre 5 feb · Real Círculo Artístico · Barcelona",
+    "da": "fre 5 feb · Real Círculo Artístico · Barcelona",
+    "fi": "pe 5 helmik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=533748&u=https%3A%2F%2Ffeverup.com%2Fm%2F533748&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-e9335fe5961d4382.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a La Ley Innata Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-05",
+   "sub": {
+    "en": "Fri 5 Feb · Paraninfo de la Universidad (UB) · Barcelona",
+    "es": "Vie 5 feb · Paraninfo de la Universidad (UB) · Barcelona",
+    "de": "Fr 5 Feb · Paraninfo de la Universidad (UB) · Barcelona",
+    "fr": "ven. 5 févr. · Paraninfo de la Universidad (UB) · Barcelona",
+    "sv": "fre 5 feb · Paraninfo de la Universidad (UB) · Barcelona",
+    "no": "fre 5 feb · Paraninfo de la Universidad (UB) · Barcelona",
+    "da": "fre 5 feb · Paraninfo de la Universidad (UB) · Barcelona",
+    "fi": "pe 5 helmik. · Paraninfo de la Universidad (UB) · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=552615&u=https%3A%2F%2Ffeverup.com%2Fm%2F552615&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Coldplay vs. Imagine Dragons Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-05",
+   "sub": {
+    "en": "Fri 5 Feb · Iglesia del Sagrado Corazón · Barcelona",
+    "es": "Vie 5 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "de": "Fr 5 Feb · Iglesia del Sagrado Corazón · Barcelona",
+    "fr": "ven. 5 févr. · Iglesia del Sagrado Corazón · Barcelona",
+    "sv": "fre 5 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "no": "fre 5 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "da": "fre 5 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "fi": "pe 5 helmik. · Iglesia del Sagrado Corazón · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=394591&u=https%3A%2F%2Ffeverup.com%2Fm%2F394591&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-7d18f5a65e425243.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Michael Jackson Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-05",
+   "sub": {
+    "en": "Fri 5 Feb · Paraninfo de la Universidad (UB) · Barcelona",
+    "es": "Vie 5 feb · Paraninfo de la Universidad (UB) · Barcelona",
+    "de": "Fr 5 Feb · Paraninfo de la Universidad (UB) · Barcelona",
+    "fr": "ven. 5 févr. · Paraninfo de la Universidad (UB) · Barcelona",
+    "sv": "fre 5 feb · Paraninfo de la Universidad (UB) · Barcelona",
+    "no": "fre 5 feb · Paraninfo de la Universidad (UB) · Barcelona",
+    "da": "fre 5 feb · Paraninfo de la Universidad (UB) · Barcelona",
+    "fi": "pe 5 helmik. · Paraninfo de la Universidad (UB) · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=800522&u=https%3A%2F%2Ffeverup.com%2Fm%2F800522&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-7d18f5a65e425243.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Elton John Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-05",
+   "sub": {
+    "en": "Fri 5 Feb · Parroquia de San Francisco de Sales · Barcelona",
+    "es": "Vie 5 feb · Parroquia de San Francisco de Sales · Barcelona",
+    "de": "Fr 5 Feb · Parroquia de San Francisco de Sales · Barcelona",
+    "fr": "ven. 5 févr. · Parroquia de San Francisco de Sales · Barcelona",
+    "sv": "fre 5 feb · Parroquia de San Francisco de Sales · Barcelona",
+    "no": "fre 5 feb · Parroquia de San Francisco de Sales · Barcelona",
+    "da": "fre 5 feb · Parroquia de San Francisco de Sales · Barcelona",
+    "fi": "pe 5 helmik. · Parroquia de San Francisco de Sales · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=818959&u=https%3A%2F%2Ffeverup.com%2Fm%2F818959&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Mecano Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-06",
+   "sub": {
+    "en": "Sat 6 Feb · Real Círculo Artístico · Barcelona",
+    "es": "Sáb 6 feb · Real Círculo Artístico · Barcelona",
+    "de": "Sa 6 Feb · Real Círculo Artístico · Barcelona",
+    "fr": "sam. 6 févr. · Real Círculo Artístico · Barcelona",
+    "sv": "lör 6 feb · Real Círculo Artístico · Barcelona",
+    "no": "lør 6 feb · Real Círculo Artístico · Barcelona",
+    "da": "lør 6 feb · Real Círculo Artístico · Barcelona",
+    "fi": "la 6 helmik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=257954&u=https%3A%2F%2Ffeverup.com%2Fm%2F257954&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "El Señor de los Anillos Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-06",
+   "sub": {
+    "en": "Sat 6 Feb · Seminari Conciliar · Barcelona",
+    "es": "Sáb 6 feb · Seminari Conciliar · Barcelona",
+    "de": "Sa 6 Feb · Seminari Conciliar · Barcelona",
+    "fr": "sam. 6 févr. · Seminari Conciliar · Barcelona",
+    "sv": "lör 6 feb · Seminari Conciliar · Barcelona",
+    "no": "lør 6 feb · Seminari Conciliar · Barcelona",
+    "da": "lør 6 feb · Seminari Conciliar · Barcelona",
+    "fi": "la 6 helmik. · Seminari Conciliar · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=524095&u=https%3A%2F%2Ffeverup.com%2Fm%2F524095&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-5dbfa33da7e00c7d.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Joan Manuel Serrat Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-06",
+   "sub": {
+    "en": "Sat 6 Feb · Real Círculo Artístico · Barcelona",
+    "es": "Sáb 6 feb · Real Círculo Artístico · Barcelona",
+    "de": "Sa 6 Feb · Real Círculo Artístico · Barcelona",
+    "fr": "sam. 6 févr. · Real Círculo Artístico · Barcelona",
+    "sv": "lör 6 feb · Real Círculo Artístico · Barcelona",
+    "no": "lør 6 feb · Real Círculo Artístico · Barcelona",
+    "da": "lør 6 feb · Real Círculo Artístico · Barcelona",
+    "fi": "la 6 helmik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=254810&u=https%3A%2F%2Ffeverup.com%2Fm%2F254810&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-08fd74879285eff3.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Las Cuatro Estaciones de Vivaldi Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-06",
+   "sub": {
+    "en": "Sat 6 Feb · Basílica de Santa Maria del Pi · Barcelona",
+    "es": "Sáb 6 feb · Basílica de Santa Maria del Pi · Barcelona",
+    "de": "Sa 6 Feb · Basílica de Santa Maria del Pi · Barcelona",
+    "fr": "sam. 6 févr. · Basílica de Santa Maria del Pi · Barcelona",
+    "sv": "lör 6 feb · Basílica de Santa Maria del Pi · Barcelona",
+    "no": "lør 6 feb · Basílica de Santa Maria del Pi · Barcelona",
+    "da": "lør 6 feb · Basílica de Santa Maria del Pi · Barcelona",
+    "fi": "la 6 helmik. · Basílica de Santa Maria del Pi · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=114664&u=https%3A%2F%2Ffeverup.com%2Fm%2F114664&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-f8a96e4bdd82a58e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Hans Zimmer Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-06",
+   "sub": {
+    "en": "Sat 6 Feb · Basílica de Santa Maria del Pi · Barcelona",
+    "es": "Sáb 6 feb · Basílica de Santa Maria del Pi · Barcelona",
+    "de": "Sa 6 Feb · Basílica de Santa Maria del Pi · Barcelona",
+    "fr": "sam. 6 févr. · Basílica de Santa Maria del Pi · Barcelona",
+    "sv": "lör 6 feb · Basílica de Santa Maria del Pi · Barcelona",
+    "no": "lør 6 feb · Basílica de Santa Maria del Pi · Barcelona",
+    "da": "lør 6 feb · Basílica de Santa Maria del Pi · Barcelona",
+    "fi": "la 6 helmik. · Basílica de Santa Maria del Pi · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=112880&u=https%3A%2F%2Ffeverup.com%2Fm%2F112880&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-5dbfa33da7e00c7d.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Historia del Pop Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-07",
+   "sub": {
+    "en": "Sun 7 Feb · Real Círculo Artístico · Barcelona",
+    "es": "Dom 7 feb · Real Círculo Artístico · Barcelona",
+    "de": "So 7 Feb · Real Círculo Artístico · Barcelona",
+    "fr": "dim. 7 févr. · Real Círculo Artístico · Barcelona",
+    "sv": "sön 7 feb · Real Círculo Artístico · Barcelona",
+    "no": "søn 7 feb · Real Círculo Artístico · Barcelona",
+    "da": "søn 7 feb · Real Círculo Artístico · Barcelona",
+    "fi": "su 7 helmik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=394483&u=https%3A%2F%2Ffeverup.com%2Fm%2F394483&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-08fd74879285eff3.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Las Cuatro Estaciones de Vivaldi Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-07",
+   "sub": {
+    "en": "Sun 7 Feb · Parroquia de San Francisco de Sales · Barcelona",
+    "es": "Dom 7 feb · Parroquia de San Francisco de Sales · Barcelona",
+    "de": "So 7 Feb · Parroquia de San Francisco de Sales · Barcelona",
+    "fr": "dim. 7 févr. · Parroquia de San Francisco de Sales · Barcelona",
+    "sv": "sön 7 feb · Parroquia de San Francisco de Sales · Barcelona",
+    "no": "søn 7 feb · Parroquia de San Francisco de Sales · Barcelona",
+    "da": "søn 7 feb · Parroquia de San Francisco de Sales · Barcelona",
+    "fi": "su 7 helmik. · Parroquia de San Francisco de Sales · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=459120&u=https%3A%2F%2Ffeverup.com%2Fm%2F459120&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-f8a96e4bdd82a58e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Lo Mejor de Hans Zimmer Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-07",
+   "sub": {
+    "en": "Sun 7 Feb · Seminari Conciliar · Barcelona",
+    "es": "Dom 7 feb · Seminari Conciliar · Barcelona",
+    "de": "So 7 Feb · Seminari Conciliar · Barcelona",
+    "fr": "dim. 7 févr. · Seminari Conciliar · Barcelona",
+    "sv": "sön 7 feb · Seminari Conciliar · Barcelona",
+    "no": "søn 7 feb · Seminari Conciliar · Barcelona",
+    "da": "søn 7 feb · Seminari Conciliar · Barcelona",
+    "fi": "su 7 helmik. · Seminari Conciliar · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=784475&u=https%3A%2F%2Ffeverup.com%2Fm%2F784475&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Joe Hisaishi Candlelight",
    "headBottom": true,
    "expires": "2027-02-07",
    "sub": {
@@ -1792,380 +3352,20 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Queen & ABBA (Candlelight)",
+   "head": "Tributo a ABBA Candlelight",
    "headBottom": true,
-   "expires": "2027-02-12",
+   "expires": "2027-02-19",
    "sub": {
-    "en": "Fri 12 Feb · Real Círculo Artístico · Barcelona",
-    "es": "Vie 12 feb · Real Círculo Artístico · Barcelona",
-    "de": "Fr 12 Feb · Real Círculo Artístico · Barcelona",
-    "fr": "ven. 12 févr. · Real Círculo Artístico · Barcelona",
-    "sv": "fre 12 feb · Real Círculo Artístico · Barcelona",
-    "no": "fre 12 feb · Real Círculo Artístico · Barcelona",
-    "da": "fre 12 feb · Real Círculo Artístico · Barcelona",
-    "fi": "pe 12 helmik. · Real Círculo Artístico · Barcelona"
+    "en": "Fri 19 Feb · Iglesia del Sagrado Corazón · Barcelona",
+    "es": "Vie 19 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "de": "Fr 19 Feb · Iglesia del Sagrado Corazón · Barcelona",
+    "fr": "ven. 19 févr. · Iglesia del Sagrado Corazón · Barcelona",
+    "sv": "fre 19 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "no": "fre 19 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "da": "fre 19 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "fi": "pe 19 helmik. · Iglesia del Sagrado Corazón · Barcelona"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=144439&u=https%3A%2F%2Ffeverup.com%2Fm%2F144439&subId1=barcelona&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-54d70da380f438ba.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "Lo Mejor de los 80 (Candlelight)",
-   "headBottom": true,
-   "expires": "2027-02-12",
-   "sub": {
-    "en": "Fri 12 Feb · Real Círculo Artístico · Barcelona",
-    "es": "Vie 12 feb · Real Círculo Artístico · Barcelona",
-    "de": "Fr 12 Feb · Real Círculo Artístico · Barcelona",
-    "fr": "ven. 12 févr. · Real Círculo Artístico · Barcelona",
-    "sv": "fre 12 feb · Real Círculo Artístico · Barcelona",
-    "no": "fre 12 feb · Real Círculo Artístico · Barcelona",
-    "da": "fre 12 feb · Real Círculo Artístico · Barcelona",
-    "fi": "pe 12 helmik. · Real Círculo Artístico · Barcelona"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=126750&u=https%3A%2F%2Ffeverup.com%2Fm%2F126750&subId1=barcelona&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "Tributo a Phil Collins (Candlelight)",
-   "headBottom": true,
-   "expires": "2027-02-13",
-   "sub": {
-    "en": "Sat 13 Feb · Real Círculo Artístico · Barcelona",
-    "es": "Sáb 13 feb · Real Círculo Artístico · Barcelona",
-    "de": "Sa 13 Feb · Real Círculo Artístico · Barcelona",
-    "fr": "sam. 13 févr. · Real Círculo Artístico · Barcelona",
-    "sv": "lör 13 feb · Real Círculo Artístico · Barcelona",
-    "no": "lør 13 feb · Real Círculo Artístico · Barcelona",
-    "da": "lør 13 feb · Real Círculo Artístico · Barcelona",
-    "fi": "la 13 helmik. · Real Círculo Artístico · Barcelona"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=126750&u=https%3A%2F%2Ffeverup.com%2Fm%2F126750&subId1=barcelona&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-54d70da380f438ba.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "Tributo a Taylor Swift (Candlelight)",
-   "headBottom": true,
-   "expires": "2027-02-13",
-   "sub": {
-    "en": "Sat 13 Feb · Real Círculo Artístico · Barcelona",
-    "es": "Sáb 13 feb · Real Círculo Artístico · Barcelona",
-    "de": "Sa 13 Feb · Real Círculo Artístico · Barcelona",
-    "fr": "sam. 13 févr. · Real Círculo Artístico · Barcelona",
-    "sv": "lör 13 feb · Real Círculo Artístico · Barcelona",
-    "no": "lør 13 feb · Real Círculo Artístico · Barcelona",
-    "da": "lør 13 feb · Real Círculo Artístico · Barcelona",
-    "fi": "la 13 helmik. · Real Círculo Artístico · Barcelona"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=139021&u=https%3A%2F%2Ffeverup.com%2Fm%2F139021&subId1=barcelona&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-a51c81e7cdd1415d.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "Valentine's Day Special",
-   "headBottom": true,
-   "expires": "2027-02-14",
-   "sub": {
-    "en": "Sun 14 Feb · Real Círculo Artístico · Barcelona",
-    "es": "Dom 14 feb · Real Círculo Artístico · Barcelona",
-    "de": "So 14 Feb · Real Círculo Artístico · Barcelona",
-    "fr": "dim. 14 févr. · Real Círculo Artístico · Barcelona",
-    "sv": "sön 14 feb · Real Círculo Artístico · Barcelona",
-    "no": "søn 14 feb · Real Círculo Artístico · Barcelona",
-    "da": "søn 14 feb · Real Círculo Artístico · Barcelona",
-    "fi": "su 14 helmik. · Real Círculo Artístico · Barcelona"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=651699&u=https%3A%2F%2Ffeverup.com%2Fm%2F651699&subId1=barcelona&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-4cfa2731fa4936a0.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "Queen vs. ABBA (Candlelight)",
-   "headBottom": true,
-   "expires": "2027-02-20",
-   "sub": {
-    "en": "Sat 20 Feb · Palau de la Música Catalana · Barcelona",
-    "es": "Sáb 20 feb · Palau de la Música Catalana · Barcelona",
-    "de": "Sa 20 Feb · Palau de la Música Catalana · Barcelona",
-    "fr": "sam. 20 févr. · Palau de la Música Catalana · Barcelona",
-    "sv": "lör 20 feb · Palau de la Música Catalana · Barcelona",
-    "no": "lør 20 feb · Palau de la Música Catalana · Barcelona",
-    "da": "lør 20 feb · Palau de la Música Catalana · Barcelona",
-    "fi": "la 20 helmik. · Palau de la Música Catalana · Barcelona"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=641347&u=https%3A%2F%2Ffeverup.com%2Fm%2F641347&subId1=barcelona&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-f8a96e4bdd82a58e.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "Tributo a Hans Zimmer (Candlelight)",
-   "headBottom": true,
-   "expires": "2027-02-20",
-   "sub": {
-    "en": "Sat 20 Feb · Palau de la Música Catalana · Barcelona",
-    "es": "Sáb 20 feb · Palau de la Música Catalana · Barcelona",
-    "de": "Sa 20 Feb · Palau de la Música Catalana · Barcelona",
-    "fr": "sam. 20 févr. · Palau de la Música Catalana · Barcelona",
-    "sv": "lör 20 feb · Palau de la Música Catalana · Barcelona",
-    "no": "lør 20 feb · Palau de la Música Catalana · Barcelona",
-    "da": "lør 20 feb · Palau de la Música Catalana · Barcelona",
-    "fi": "la 20 helmik. · Palau de la Música Catalana · Barcelona"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=405688&u=https%3A%2F%2Ffeverup.com%2Fm%2F405688&subId1=barcelona&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-7d18f5a65e425243.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "Tributo a Metallica (Candlelight)",
-   "headBottom": true,
-   "expires": "2027-02-20",
-   "sub": {
-    "en": "Sat 20 Feb · Real Círculo Artístico · Barcelona",
-    "es": "Sáb 20 feb · Real Círculo Artístico · Barcelona",
-    "de": "Sa 20 Feb · Real Círculo Artístico · Barcelona",
-    "fr": "sam. 20 févr. · Real Círculo Artístico · Barcelona",
-    "sv": "lör 20 feb · Real Círculo Artístico · Barcelona",
-    "no": "lør 20 feb · Real Círculo Artístico · Barcelona",
-    "da": "lør 20 feb · Real Círculo Artístico · Barcelona",
-    "fi": "la 20 helmik. · Real Círculo Artístico · Barcelona"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=250017&u=https%3A%2F%2Ffeverup.com%2Fm%2F250017&subId1=barcelona&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "Tributo a Ariana Grande (Candlelight)",
-   "headBottom": true,
-   "expires": "2027-02-21",
-   "sub": {
-    "en": "Sun 21 Feb · Seminari Conciliar · Barcelona",
-    "es": "Dom 21 feb · Seminari Conciliar · Barcelona",
-    "de": "So 21 Feb · Seminari Conciliar · Barcelona",
-    "fr": "dim. 21 févr. · Seminari Conciliar · Barcelona",
-    "sv": "sön 21 feb · Seminari Conciliar · Barcelona",
-    "no": "søn 21 feb · Seminari Conciliar · Barcelona",
-    "da": "søn 21 feb · Seminari Conciliar · Barcelona",
-    "fi": "su 21 helmik. · Seminari Conciliar · Barcelona"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=784738&u=https%3A%2F%2Ffeverup.com%2Fm%2F784738&subId1=barcelona&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-08fd74879285eff3.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "Las Cuatro Estaciones de Vivaldi (Candlelight)",
-   "headBottom": true,
-   "expires": "2027-02-21",
-   "sub": {
-    "en": "Sun 21 Feb · Parroquia de San Francisco de Sales · Barcelona",
-    "es": "Dom 21 feb · Parroquia de San Francisco de Sales · Barcelona",
-    "de": "So 21 Feb · Parroquia de San Francisco de Sales · Barcelona",
-    "fr": "dim. 21 févr. · Parroquia de San Francisco de Sales · Barcelona",
-    "sv": "sön 21 feb · Parroquia de San Francisco de Sales · Barcelona",
-    "no": "søn 21 feb · Parroquia de San Francisco de Sales · Barcelona",
-    "da": "søn 21 feb · Parroquia de San Francisco de Sales · Barcelona",
-    "fi": "su 21 helmik. · Parroquia de San Francisco de Sales · Barcelona"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=459120&u=https%3A%2F%2Ffeverup.com%2Fm%2F459120&subId1=barcelona&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=404761&u=https%3A%2F%2Ffeverup.com%2Fm%2F404761&subId1=barcelona&intsrc=CATF_15532",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -2192,7 +3392,207 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "La Ley Innata (Candlelight)",
+   "head": "Queen vs. ABBA Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-20",
+   "sub": {
+    "en": "Sat 20 Feb · Palau de la Música Catalana · Barcelona",
+    "es": "Sáb 20 feb · Palau de la Música Catalana · Barcelona",
+    "de": "Sa 20 Feb · Palau de la Música Catalana · Barcelona",
+    "fr": "sam. 20 févr. · Palau de la Música Catalana · Barcelona",
+    "sv": "lör 20 feb · Palau de la Música Catalana · Barcelona",
+    "no": "lør 20 feb · Palau de la Música Catalana · Barcelona",
+    "da": "lør 20 feb · Palau de la Música Catalana · Barcelona",
+    "fi": "la 20 helmik. · Palau de la Música Catalana · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=641347&u=https%3A%2F%2Ffeverup.com%2Fm%2F641347&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Ed Sheeran & Coldplay Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-20",
+   "sub": {
+    "en": "Sat 20 Feb · Real Círculo Artístico · Barcelona",
+    "es": "Sáb 20 feb · Real Círculo Artístico · Barcelona",
+    "de": "Sa 20 Feb · Real Círculo Artístico · Barcelona",
+    "fr": "sam. 20 févr. · Real Círculo Artístico · Barcelona",
+    "sv": "lör 20 feb · Real Círculo Artístico · Barcelona",
+    "no": "lør 20 feb · Real Círculo Artístico · Barcelona",
+    "da": "lør 20 feb · Real Círculo Artístico · Barcelona",
+    "fi": "la 20 helmik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=592334&u=https%3A%2F%2Ffeverup.com%2Fm%2F592334&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "El Señor de los Anillos Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-20",
+   "sub": {
+    "en": "Sat 20 Feb · Seminari Conciliar · Barcelona",
+    "es": "Sáb 20 feb · Seminari Conciliar · Barcelona",
+    "de": "Sa 20 Feb · Seminari Conciliar · Barcelona",
+    "fr": "sam. 20 févr. · Seminari Conciliar · Barcelona",
+    "sv": "lör 20 feb · Seminari Conciliar · Barcelona",
+    "no": "lør 20 feb · Seminari Conciliar · Barcelona",
+    "da": "lør 20 feb · Seminari Conciliar · Barcelona",
+    "fi": "la 20 helmik. · Seminari Conciliar · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=524095&u=https%3A%2F%2Ffeverup.com%2Fm%2F524095&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-0ce58bfefe254661.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Metallica Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-20",
+   "sub": {
+    "en": "Sat 20 Feb · Real Círculo Artístico · Barcelona",
+    "es": "Sáb 20 feb · Real Círculo Artístico · Barcelona",
+    "de": "Sa 20 Feb · Real Círculo Artístico · Barcelona",
+    "fr": "sam. 20 févr. · Real Círculo Artístico · Barcelona",
+    "sv": "lör 20 feb · Real Círculo Artístico · Barcelona",
+    "no": "lør 20 feb · Real Círculo Artístico · Barcelona",
+    "da": "lør 20 feb · Real Círculo Artístico · Barcelona",
+    "fi": "la 20 helmik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=250017&u=https%3A%2F%2Ffeverup.com%2Fm%2F250017&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-a51c81e7cdd1415d.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Lo Mejor de los 80 Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-21",
+   "sub": {
+    "en": "Sun 21 Feb · Real Círculo Artístico · Barcelona",
+    "es": "Dom 21 feb · Real Círculo Artístico · Barcelona",
+    "de": "So 21 Feb · Real Círculo Artístico · Barcelona",
+    "fr": "dim. 21 févr. · Real Círculo Artístico · Barcelona",
+    "sv": "sön 21 feb · Real Círculo Artístico · Barcelona",
+    "no": "søn 21 feb · Real Círculo Artístico · Barcelona",
+    "da": "søn 21 feb · Real Círculo Artístico · Barcelona",
+    "fi": "su 21 helmik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=126750&u=https%3A%2F%2Ffeverup.com%2Fm%2F126750&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-e9335fe5961d4382.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Queen vs. The Beatles Candlelight",
    "headBottom": true,
    "expires": "2027-02-21",
    "sub": {
@@ -2205,7 +3605,807 @@
     "da": "søn 21 feb · Palau de la Música Catalana · Barcelona",
     "fi": "su 21 helmik. · Palau de la Música Catalana · Barcelona"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=652201&u=https%3A%2F%2Ffeverup.com%2Fm%2F652201&subId1=barcelona&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=641348&u=https%3A%2F%2Ffeverup.com%2Fm%2F641348&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-a51c81e7cdd1415d.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Lo Mejor de los 80 Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-26",
+   "sub": {
+    "en": "Fri 26 Feb · Real Círculo Artístico · Barcelona",
+    "es": "Vie 26 feb · Real Círculo Artístico · Barcelona",
+    "de": "Fr 26 Feb · Real Círculo Artístico · Barcelona",
+    "fr": "ven. 26 févr. · Real Círculo Artístico · Barcelona",
+    "sv": "fre 26 feb · Real Círculo Artístico · Barcelona",
+    "no": "fre 26 feb · Real Círculo Artístico · Barcelona",
+    "da": "fre 26 feb · Real Círculo Artístico · Barcelona",
+    "fi": "pe 26 helmik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=126750&u=https%3A%2F%2Ffeverup.com%2Fm%2F126750&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-f8a96e4bdd82a58e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Hans Zimmer Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-26",
+   "sub": {
+    "en": "Fri 26 Feb · Iglesia del Sagrado Corazón · Barcelona",
+    "es": "Vie 26 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "de": "Fr 26 Feb · Iglesia del Sagrado Corazón · Barcelona",
+    "fr": "ven. 26 févr. · Iglesia del Sagrado Corazón · Barcelona",
+    "sv": "fre 26 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "no": "fre 26 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "da": "fre 26 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "fi": "pe 26 helmik. · Iglesia del Sagrado Corazón · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=405688&u=https%3A%2F%2Ffeverup.com%2Fm%2F405688&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-e9335fe5961d4382.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Marc Anthony Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-26",
+   "sub": {
+    "en": "Fri 26 Feb · Iglesia del Sagrado Corazón · Barcelona",
+    "es": "Vie 26 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "de": "Fr 26 Feb · Iglesia del Sagrado Corazón · Barcelona",
+    "fr": "ven. 26 févr. · Iglesia del Sagrado Corazón · Barcelona",
+    "sv": "fre 26 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "no": "fre 26 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "da": "fre 26 feb · Iglesia del Sagrado Corazón · Barcelona",
+    "fi": "pe 26 helmik. · Iglesia del Sagrado Corazón · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=711681&u=https%3A%2F%2Ffeverup.com%2Fm%2F711681&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Joe Hisaishi Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-26",
+   "sub": {
+    "en": "Fri 26 Feb · Real Círculo Artístico · Barcelona",
+    "es": "Vie 26 feb · Real Círculo Artístico · Barcelona",
+    "de": "Fr 26 Feb · Real Círculo Artístico · Barcelona",
+    "fr": "ven. 26 févr. · Real Círculo Artístico · Barcelona",
+    "sv": "fre 26 feb · Real Círculo Artístico · Barcelona",
+    "no": "fre 26 feb · Real Círculo Artístico · Barcelona",
+    "da": "fre 26 feb · Real Círculo Artístico · Barcelona",
+    "fi": "pe 26 helmik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=322602&u=https%3A%2F%2Ffeverup.com%2Fm%2F322602&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-54d70da380f438ba.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Momentos Musicales de Mozart Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-26",
+   "sub": {
+    "en": "Fri 26 Feb · Cripta Gaudí · Barcelona",
+    "es": "Vie 26 feb · Cripta Gaudí · Barcelona",
+    "de": "Fr 26 Feb · Cripta Gaudí · Barcelona",
+    "fr": "ven. 26 févr. · Cripta Gaudí · Barcelona",
+    "sv": "fre 26 feb · Cripta Gaudí · Barcelona",
+    "no": "fre 26 feb · Cripta Gaudí · Barcelona",
+    "da": "fre 26 feb · Cripta Gaudí · Barcelona",
+    "fi": "pe 26 helmik. · Cripta Gaudí · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=127977&u=https%3A%2F%2Ffeverup.com%2Fm%2F127977&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Mecano Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-27",
+   "sub": {
+    "en": "Sat 27 Feb · Real Círculo Artístico · Barcelona",
+    "es": "Sáb 27 feb · Real Círculo Artístico · Barcelona",
+    "de": "Sa 27 Feb · Real Círculo Artístico · Barcelona",
+    "fr": "sam. 27 févr. · Real Círculo Artístico · Barcelona",
+    "sv": "lör 27 feb · Real Círculo Artístico · Barcelona",
+    "no": "lør 27 feb · Real Círculo Artístico · Barcelona",
+    "da": "lør 27 feb · Real Círculo Artístico · Barcelona",
+    "fi": "la 27 helmik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=257954&u=https%3A%2F%2Ffeverup.com%2Fm%2F257954&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-7d18f5a65e425243.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Queen & ABBA Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-27",
+   "sub": {
+    "en": "Sat 27 Feb · Real Círculo Artístico · Barcelona",
+    "es": "Sáb 27 feb · Real Círculo Artístico · Barcelona",
+    "de": "Sa 27 Feb · Real Círculo Artístico · Barcelona",
+    "fr": "sam. 27 févr. · Real Círculo Artístico · Barcelona",
+    "sv": "lör 27 feb · Real Círculo Artístico · Barcelona",
+    "no": "lør 27 feb · Real Círculo Artístico · Barcelona",
+    "da": "lør 27 feb · Real Círculo Artístico · Barcelona",
+    "fi": "la 27 helmik. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=144439&u=https%3A%2F%2Ffeverup.com%2Fm%2F144439&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-e9335fe5961d4382.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Ludovico Einaudi Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-27",
+   "sub": {
+    "en": "Sat 27 Feb · Basílica de Santa Maria del Pi · Barcelona",
+    "es": "Sáb 27 feb · Basílica de Santa Maria del Pi · Barcelona",
+    "de": "Sa 27 Feb · Basílica de Santa Maria del Pi · Barcelona",
+    "fr": "sam. 27 févr. · Basílica de Santa Maria del Pi · Barcelona",
+    "sv": "lör 27 feb · Basílica de Santa Maria del Pi · Barcelona",
+    "no": "lør 27 feb · Basílica de Santa Maria del Pi · Barcelona",
+    "da": "lør 27 feb · Basílica de Santa Maria del Pi · Barcelona",
+    "fi": "la 27 helmik. · Basílica de Santa Maria del Pi · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=118453&u=https%3A%2F%2Ffeverup.com%2Fm%2F118453&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-5dbfa33da7e00c7d.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Queen vs. ABBA Candlelight",
+   "headBottom": true,
+   "expires": "2027-02-28",
+   "sub": {
+    "en": "Sun 28 Feb · Palau de la Música Catalana · Barcelona",
+    "es": "Dom 28 feb · Palau de la Música Catalana · Barcelona",
+    "de": "So 28 Feb · Palau de la Música Catalana · Barcelona",
+    "fr": "dim. 28 févr. · Palau de la Música Catalana · Barcelona",
+    "sv": "sön 28 feb · Palau de la Música Catalana · Barcelona",
+    "no": "søn 28 feb · Palau de la Música Catalana · Barcelona",
+    "da": "søn 28 feb · Palau de la Música Catalana · Barcelona",
+    "fi": "su 28 helmik. · Palau de la Música Catalana · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=641347&u=https%3A%2F%2Ffeverup.com%2Fm%2F641347&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Camarón, Morente y Lola Flores…",
+   "headBottom": true,
+   "expires": "2027-03-05",
+   "sub": {
+    "en": "Fri 5 Mar · Iglesia del Sagrado Corazón · Barcelona",
+    "es": "Vie 5 mar · Iglesia del Sagrado Corazón · Barcelona",
+    "de": "Fr 5 Mär · Iglesia del Sagrado Corazón · Barcelona",
+    "fr": "ven. 5 mars · Iglesia del Sagrado Corazón · Barcelona",
+    "sv": "fre 5 mar · Iglesia del Sagrado Corazón · Barcelona",
+    "no": "fre 5 mar · Iglesia del Sagrado Corazón · Barcelona",
+    "da": "fre 5 mar · Iglesia del Sagrado Corazón · Barcelona",
+    "fi": "pe 5 maalisk. · Iglesia del Sagrado Corazón · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=819078&u=https%3A%2F%2Ffeverup.com%2Fm%2F819078&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-7d18f5a65e425243.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Fleetwood Mac Candlelight",
+   "headBottom": true,
+   "expires": "2027-03-06",
+   "sub": {
+    "en": "Sat 6 Mar · Real Círculo Artístico · Barcelona",
+    "es": "Sáb 6 mar · Real Círculo Artístico · Barcelona",
+    "de": "Sa 6 Mär · Real Círculo Artístico · Barcelona",
+    "fr": "sam. 6 mars · Real Círculo Artístico · Barcelona",
+    "sv": "lör 6 mar · Real Círculo Artístico · Barcelona",
+    "no": "lør 6 mar · Real Círculo Artístico · Barcelona",
+    "da": "lør 6 mar · Real Círculo Artístico · Barcelona",
+    "fi": "la 6 maalisk. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=641359&u=https%3A%2F%2Ffeverup.com%2Fm%2F641359&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-7d18f5a65e425243.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Queen & ABBA Candlelight",
+   "headBottom": true,
+   "expires": "2027-03-06",
+   "sub": {
+    "en": "Sat 6 Mar · Real Círculo Artístico · Barcelona",
+    "es": "Sáb 6 mar · Real Círculo Artístico · Barcelona",
+    "de": "Sa 6 Mär · Real Círculo Artístico · Barcelona",
+    "fr": "sam. 6 mars · Real Círculo Artístico · Barcelona",
+    "sv": "lör 6 mar · Real Círculo Artístico · Barcelona",
+    "no": "lør 6 mar · Real Círculo Artístico · Barcelona",
+    "da": "lør 6 mar · Real Círculo Artístico · Barcelona",
+    "fi": "la 6 maalisk. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=144439&u=https%3A%2F%2Ffeverup.com%2Fm%2F144439&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-7d18f5a65e425243.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Queen & ABBA Candlelight",
+   "headBottom": true,
+   "expires": "2027-03-07",
+   "sub": {
+    "en": "Sun 7 Mar · Real Círculo Artístico · Barcelona",
+    "es": "Dom 7 mar · Real Círculo Artístico · Barcelona",
+    "de": "So 7 Mär · Real Círculo Artístico · Barcelona",
+    "fr": "dim. 7 mars · Real Círculo Artístico · Barcelona",
+    "sv": "sön 7 mar · Real Círculo Artístico · Barcelona",
+    "no": "søn 7 mar · Real Círculo Artístico · Barcelona",
+    "da": "søn 7 mar · Real Círculo Artístico · Barcelona",
+    "fi": "su 7 maalisk. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=144439&u=https%3A%2F%2Ffeverup.com%2Fm%2F144439&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-0ce58bfefe254661.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Queen Candlelight",
+   "headBottom": true,
+   "expires": "2027-03-12",
+   "sub": {
+    "en": "Fri 12 Mar · Iglesia del Sagrado Corazón · Barcelona",
+    "es": "Vie 12 mar · Iglesia del Sagrado Corazón · Barcelona",
+    "de": "Fr 12 Mär · Iglesia del Sagrado Corazón · Barcelona",
+    "fr": "ven. 12 mars · Iglesia del Sagrado Corazón · Barcelona",
+    "sv": "fre 12 mar · Iglesia del Sagrado Corazón · Barcelona",
+    "no": "fre 12 mar · Iglesia del Sagrado Corazón · Barcelona",
+    "da": "fre 12 mar · Iglesia del Sagrado Corazón · Barcelona",
+    "fi": "pe 12 maalisk. · Iglesia del Sagrado Corazón · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=394589&u=https%3A%2F%2Ffeverup.com%2Fm%2F394589&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Joe Hisaishi Candlelight",
+   "headBottom": true,
+   "expires": "2027-03-13",
+   "sub": {
+    "en": "Sat 13 Mar · Real Círculo Artístico · Barcelona",
+    "es": "Sáb 13 mar · Real Círculo Artístico · Barcelona",
+    "de": "Sa 13 Mär · Real Círculo Artístico · Barcelona",
+    "fr": "sam. 13 mars · Real Círculo Artístico · Barcelona",
+    "sv": "lör 13 mar · Real Círculo Artístico · Barcelona",
+    "no": "lør 13 mar · Real Círculo Artístico · Barcelona",
+    "da": "lør 13 mar · Real Círculo Artístico · Barcelona",
+    "fi": "la 13 maalisk. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=322602&u=https%3A%2F%2Ffeverup.com%2Fm%2F322602&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-a51c81e7cdd1415d.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Lo Mejor de los 80 Candlelight",
+   "headBottom": true,
+   "expires": "2027-03-13",
+   "sub": {
+    "en": "Sat 13 Mar · Real Círculo Artístico · Barcelona",
+    "es": "Sáb 13 mar · Real Círculo Artístico · Barcelona",
+    "de": "Sa 13 Mär · Real Círculo Artístico · Barcelona",
+    "fr": "sam. 13 mars · Real Círculo Artístico · Barcelona",
+    "sv": "lör 13 mar · Real Círculo Artístico · Barcelona",
+    "no": "lør 13 mar · Real Círculo Artístico · Barcelona",
+    "da": "lør 13 mar · Real Círculo Artístico · Barcelona",
+    "fi": "la 13 maalisk. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=126750&u=https%3A%2F%2Ffeverup.com%2Fm%2F126750&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Phil Collins Candlelight",
+   "headBottom": true,
+   "expires": "2027-03-20",
+   "sub": {
+    "en": "Sat 20 Mar · Real Círculo Artístico · Barcelona",
+    "es": "Sáb 20 mar · Real Círculo Artístico · Barcelona",
+    "de": "Sa 20 Mär · Real Círculo Artístico · Barcelona",
+    "fr": "sam. 20 mars · Real Círculo Artístico · Barcelona",
+    "sv": "lör 20 mar · Real Círculo Artístico · Barcelona",
+    "no": "lør 20 mar · Real Círculo Artístico · Barcelona",
+    "da": "lør 20 mar · Real Círculo Artístico · Barcelona",
+    "fi": "la 20 maalisk. · Real Círculo Artístico · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=533748&u=https%3A%2F%2Ffeverup.com%2Fm%2F533748&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-54d70da380f438ba.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Ariana Grande Candlelight",
+   "headBottom": true,
+   "expires": "2027-03-21",
+   "sub": {
+    "en": "Sun 21 Mar · Seminari Conciliar · Barcelona",
+    "es": "Dom 21 mar · Seminari Conciliar · Barcelona",
+    "de": "So 21 Mär · Seminari Conciliar · Barcelona",
+    "fr": "dim. 21 mars · Seminari Conciliar · Barcelona",
+    "sv": "sön 21 mar · Seminari Conciliar · Barcelona",
+    "no": "søn 21 mar · Seminari Conciliar · Barcelona",
+    "da": "søn 21 mar · Seminari Conciliar · Barcelona",
+    "fi": "su 21 maalisk. · Seminari Conciliar · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=784738&u=https%3A%2F%2Ffeverup.com%2Fm%2F784738&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-e9335fe5961d4382.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Coldplay & Imagine Dragons Candlelight",
+   "headBottom": true,
+   "expires": "2027-03-26",
+   "sub": {
+    "en": "Fri 26 Mar · Palau de la Música Catalana · Barcelona",
+    "es": "Vie 26 mar · Palau de la Música Catalana · Barcelona",
+    "de": "Fr 26 Mär · Palau de la Música Catalana · Barcelona",
+    "fr": "ven. 26 mars · Palau de la Música Catalana · Barcelona",
+    "sv": "fre 26 mar · Palau de la Música Catalana · Barcelona",
+    "no": "fre 26 mar · Palau de la Música Catalana · Barcelona",
+    "da": "fre 26 mar · Palau de la Música Catalana · Barcelona",
+    "fi": "pe 26 maalisk. · Palau de la Música Catalana · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=272010&u=https%3A%2F%2Ffeverup.com%2Fm%2F272010&subId1=barcelona&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-f8a96e4bdd82a58e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Hans Zimmer Candlelight",
+   "headBottom": true,
+   "expires": "2027-03-26",
+   "sub": {
+    "en": "Fri 26 Mar · Palau de la Música Catalana · Barcelona",
+    "es": "Vie 26 mar · Palau de la Música Catalana · Barcelona",
+    "de": "Fr 26 Mär · Palau de la Música Catalana · Barcelona",
+    "fr": "ven. 26 mars · Palau de la Música Catalana · Barcelona",
+    "sv": "fre 26 mar · Palau de la Música Catalana · Barcelona",
+    "no": "fre 26 mar · Palau de la Música Catalana · Barcelona",
+    "da": "fre 26 mar · Palau de la Música Catalana · Barcelona",
+    "fi": "pe 26 maalisk. · Palau de la Música Catalana · Barcelona"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=405688&u=https%3A%2F%2Ffeverup.com%2Fm%2F405688&subId1=barcelona&intsrc=CATF_15532",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
